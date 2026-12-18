@@ -148,6 +148,41 @@ private func log(_ event: HookEvent) throws {
   // session-history cache must not suppress a durably saved capture or payload.
   try? append(line, to: sessionFile(event.vendor, event.session))
 }
+
+// Keep the selected entry immutable while checking repository boundaries.
+// Mutating the optional inside its own binding crashes Swift 6.1 in Release.
+private func validatedEntry(in map: PathMap, cwd: String, pathChecks: inout Int) -> PathEntry? {
+  guard let known = map.resolveCanonical(cwd) else { return nil }
+  if known.directoryIdentity == nil || Wire.fileIdentity(known.path) != known.directoryIdentity
+    || Wire.fileIdentity(
+      URL(fileURLWithPath: known.path).appendingPathComponent(".git").path,
+      trackRegularFileChanges: true)
+      != known.repositoryIdentity
+    || (known.repositoryIdentity != nil
+      && (known.gitDirectories?.path != known.path || known.gitDirectories?.isCurrent != true))
+  {
+    return nil
+  }
+  if Wire.under(locations.home.path, known.path)
+    || ["/Users", "/Volumes", "/Applications", "/Library", "/System"].contains(known.path)
+  {
+    return nil
+  }
+  // Do not leak a parent's notes into a newly created, as-yet-unregistered nested repo.
+  var dir = URL(fileURLWithPath: cwd)
+  while dir.path != known.path && pathChecks < 50 {
+    pathChecks += 1
+    if FileManager.default.fileExists(atPath: dir.appendingPathComponent(".git").path) {
+      return nil
+    }
+    let parent = dir.deletingLastPathComponent()
+    guard parent != dir else { return nil }
+    dir = parent
+  }
+  guard pathChecks < 50 else { return nil }
+  return known
+}
+
 private func run() throws {
   let args = Array(CommandLine.arguments.dropFirst())
   guard args.count == 1, ["claude", "codex"].contains(args[0]) else { throw Failure.invalid }
@@ -186,45 +221,8 @@ private func run() throws {
   let map = try JSONDecoder().decode(
     PathMap.self, from: readFile(locations.file("payloads/paths.json")))
   guard map.schema == Wire.schema else { throw Failure.invalid }
-  var entry = map.resolveCanonical(cwd)
-  if let known = entry,
-    known.directoryIdentity == nil || Wire.fileIdentity(known.path) != known.directoryIdentity
-      || Wire.fileIdentity(
-        URL(fileURLWithPath: known.path).appendingPathComponent(".git").path,
-        trackRegularFileChanges: true)
-        != known.repositoryIdentity
-      || (known.repositoryIdentity != nil
-        && (known.gitDirectories?.path != known.path || known.gitDirectories?.isCurrent != true))
-  {
-    entry = nil
-  }
-  if let known = entry,
-    Wire.under(locations.home.path, known.path)
-      || ["/Users", "/Volumes", "/Applications", "/Library", "/System"].contains(known.path)
-  {
-    entry = nil
-  }
   var pathChecks = 0
-  // Do not leak a parent's notes into a newly created, as-yet-unregistered nested repo.
-  if let known = entry {
-    var dir = URL(fileURLWithPath: cwd)
-    var depth = 0
-    while dir.path != known.path && depth < 50 {
-      pathChecks += 1
-      if FileManager.default.fileExists(atPath: dir.appendingPathComponent(".git").path) {
-        entry = nil
-        break
-      }
-      let parent = dir.deletingLastPathComponent()
-      if parent == dir {
-        entry = nil
-        break
-      }
-      dir = parent
-      depth += 1
-    }
-    if depth == 50 { entry = nil }
-  }
+  let entry = validatedEntry(in: map, cwd: cwd, pathChecks: &pathChecks)
   var event = HookEvent(vendor: vendor, event: name, session: session, cwd: cwd)
   if let versionData = try? readFile(locations.file("qualification/versions.json"), limit: 16384),
     let versions = try? JSONSerialization.jsonObject(with: versionData) as? [String: Any]

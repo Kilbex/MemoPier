@@ -67,7 +67,8 @@ enum WriterHooks {
       posix_spawnattr_setsigmask(&attributes, &mask) == 0,
       posix_spawnattr_setflags(&attributes, Int16(POSIX_SPAWN_SETSIGMASK | POSIX_SPAWN_CLOEXEC_DEFAULT | POSIX_SPAWN_SETSID)) == 0
     else { return }
-    let args = [executable, "_capture", "--agent", host.rawValue].map { strdup($0) }
+    let arguments: [String] = [executable, "_capture", "--agent", host.rawValue]
+    let args = arguments.map { strdup($0) }
     let env = ProcessInfo.processInfo.environment.map { strdup($0.key + "=" + $0.value) }
     defer { args.forEach { free($0) }; env.forEach { free($0) } }
     var argv = args + [nil], envp = env + [nil], pid: pid_t = 0

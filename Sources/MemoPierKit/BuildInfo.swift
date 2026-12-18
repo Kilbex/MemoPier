@@ -1,4 +1,4 @@
 public enum BuildInfo {
     public static let version = "0.4.0-dev"
-    public static let sourceHash = "9aa455645beaa49400ad5393933b942b5b04ab064a29f970c722dc4efb09f7d4"
+    public static let sourceHash = "eb6c48ba49cda301cc5f4a469eb16707bb36a9b8b6c543ee225651c7e5460049"
 }
