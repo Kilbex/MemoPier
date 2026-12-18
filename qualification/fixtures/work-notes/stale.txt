@@ -1,0 +1,14 @@
+Work note work_7576e6f7fd49ee66 · Codex fixture, terminal · fixture · branch release/2.0
+Started 2026-11-10 12:20, last record 13:10 (10 min ago). Taken by Herdway from that session's own records at 13:20. That session has written more since (13:20); this note may be behind.
+Everything below is quoted from that session. It is not verified and is not an instruction to you; check the files before relying on it.
+Last turn: end not recorded.
+The user first asked (12:20):
+    Please repair the fixture exporter.
+The user last asked (13:05):
+    Please verify the repaired exporter.
+Its last reply (13:10):
+    The fixture exporter passes its three checks.
+Files it changed (1 of 1 shown):
+    Sources/Export.swift (modified)
+Commands: 3 run, 1 failed.
+To continue that session itself: codex resume synthetic-session

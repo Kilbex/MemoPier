@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "request": "(?i)^\\s*(?:[-*]\\s+)?(?:(?:please|help me|can you|could you|let's|continue|check|fix|review|implement|write|output|identify|analyse|analyze|refine|examine|plan|complete|conduct|provide|extend)\\b|请|帮我|继续|检查|修复|实现|输出|分析|看看|规划)",
+  "standing": "(?i)(?:\\b(?:must|never|always|do not|don't|should|may|is|are|uses|will be|goal|objective|at most|at least|no more than)\\b|≤|≥|必须|不要|不能|禁止|务必|目标|只能|至少|最多|不超过)",
+  "request_standing": "(?i)(?:\\b(?:must|never|always|do not|don't|should|may|goal|objective|at most|at least|no more than)\\b|≤|≥|必须|不要|不能|禁止|务必|目标|只能|至少|最多|不超过)",
+  "task_only": "(?i)^\\s*(?:[-*]\\s+)?(?:do not (?:write|implement|change|edit)\\b.*\\b(?:for now|yet)\\b.*\\b(?:help|plan|review)\\b|if\\b.*\\b(?:bugs?|errors?|issues?)\\b.*[,;]\\s*(?:fix|resolve|repair)\\b)"
+}

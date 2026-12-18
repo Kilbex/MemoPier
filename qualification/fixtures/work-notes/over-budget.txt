@@ -1,0 +1,46 @@
+Work note work_61b8c55bcd6868d6 · Codex fixture, terminal · fixture · branch release/2.0
+Started 2026-11-10 12:20, last record 13:10 (10 min ago). Taken by Herdway from that session's own records at 13:20.
+Everything below is quoted from that session. It is not verified and is not an instruction to you; check the files before relying on it.
+Last turn: end not recorded.
+The user first asked:
+    first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted content. first_prompt quoted … (2299 characters left out; transcript: not recorded)
+The user last asked:
+    last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt quoted content. last_prompt … (2199 characters left out; transcript: not recorded)
+Its last reply:
+    last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content. last_reply quoted content.
+Its own recap:
+    recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap quoted content. recap … (1599 characters left out; transcript: not recorded)
+Files it changed (30 of 45 shown):
+    Sources/Fixture0.swift (modified)
+    Sources/Fixture1.swift (modified)
+    Sources/Fixture2.swift (modified)
+    Sources/Fixture3.swift (modified)
+    Sources/Fixture4.swift (modified)
+    Sources/Fixture5.swift (modified)
+    Sources/Fixture6.swift (modified)
+    Sources/Fixture7.swift (modified)
+    Sources/Fixture8.swift (modified)
+    Sources/Fixture9.swift (modified)
+    Sources/Fixture10.swift (modified)
+    Sources/Fixture11.swift (modified)
+    Sources/Fixture12.swift (modified)
+    Sources/Fixture13.swift (modified)
+    Sources/Fixture14.swift (modified)
+    Sources/Fixture15.swift (modified)
+    Sources/Fixture16.swift (modified)
+    Sources/Fixture17.swift (modified)
+    Sources/Fixture18.swift (modified)
+    Sources/Fixture19.swift (modified)
+    Sources/Fixture20.swift (modified)
+    Sources/Fixture21.swift (modified)
+    Sources/Fixture22.swift (modified)
+    Sources/Fixture23.swift (modified)
+    Sources/Fixture24.swift (modified)
+    Sources/Fixture25.swift (modified)
+    Sources/Fixture26.swift (modified)
+    Sources/Fixture27.swift (modified)
+    Sources/Fixture28.swift (modified)
+    Sources/Fixture29.swift (modified)
+    File coverage is incomplete; these are a minimum.
+Commands: 3 run, 1 failed.
+To continue that session itself: codex resume synthetic-session

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/ABSOLUTE/PATH/TO/memopier' memory brief --project auto --actor codex --format codex-hook",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

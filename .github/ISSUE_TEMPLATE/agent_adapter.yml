@@ -1,0 +1,26 @@
+name: Agent adapter proposal
+description: Propose an integration using the contributor ladder
+body:
+  - type: input
+    id: host
+    attributes:
+      label: Agent, version and platform
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Proposed scope
+      options:
+        - Workspace-bound MCP
+        - Reviewed setup and diagnostics
+        - Opt-in Work Notes capture
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and offline test plan
+      description: Describe cwd, MCP client identifier, configuration and hooks. Use synthetic examples and link public documentation.
+    validations:
+      required: true

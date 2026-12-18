@@ -1,0 +1,11 @@
+{
+  "memopier-brief": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "MEMOPIER_HOME='/ISOLATED/CONTROL/HOME' '/ABSOLUTE/PATH/TO/memopier' memory brief --project auto --actor antigravity --format antigravity-hook",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "memopier": {
+      "command": "/ABSOLUTE/PATH/TO/memopier",
+      "args": ["memory", "mcp", "--project", "auto", "--actor", "claude-code", "--profile", "agent"],
+      "env": {"MEMOPIER_HOME": "/ISOLATED/CONTROL/HOME"}
+    }
+  }
+}

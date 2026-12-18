@@ -1,0 +1,15 @@
+# Use only in a disposable CODEX_HOME for verification; replace all placeholders.
+# One agent-wide entry serves every enabled project: `--project auto` resolves the
+# managed project from the session's working directory and lists no tools elsewhere.
+[features]
+memories = false
+
+[mcp_servers.memopier]
+command = "/ABSOLUTE/PATH/TO/memopier"
+args = ["memory", "mcp", "--project", "auto", "--actor", "codex", "--profile", "agent"]
+required = false
+startup_timeout_sec = 10
+tool_timeout_sec = 30
+
+[mcp_servers.memopier.env]
+MEMOPIER_HOME = "/ISOLATED/CONTROL/HOME"

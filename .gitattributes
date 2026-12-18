@@ -1,0 +1,3 @@
+# Omit generated qualification receipts and sibling-checkout drift checks from git archive exports.
+qualification/receipts export-ignore
+tools/check-herdway-drift.sh export-ignore

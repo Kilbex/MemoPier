@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible issue with MemoPier
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: macOS, chip, MemoPier version, installation method and affected host versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: Use an empty project and synthetic content. Include expected and observed results.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Redacted doctor output
+      description: Review memopier doctor --json first. Remove private paths, project names and identifiers. Never attach transcripts, settings, databases or secrets.
+      render: json

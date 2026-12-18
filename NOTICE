@@ -1,0 +1,12 @@
+MemoPier
+Copyright (c) 2026 Maya Bennett <iarmy0102@gmail.com>
+Licensed under the MIT License (see LICENSE).
+
+MemoPier includes software developed for the Claude-Mem project.
+Claude-Mem, Copyright 2026 Alex Newman, Apache License 2.0.
+See Sources/ThirdPartyNotices/claude-mem for its license and notice.
+
+The distribution also includes material from engram, Gitleaks, and tiktoken.
+Their MIT license texts and copyright notices are in Sources/ThirdPartyNotices/
+and Sources/TokenizerResources/tiktoken-LICENSE.txt. Binary distributions
+carry these folders inside MemoPier_MemoPierKit.bundle/Contents/Resources/.

@@ -1,0 +1,64 @@
+name: Draft macOS release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/check-hygiene.py
+      - run: swift test
+      - name: Build both architectures and generate the tap formula
+        run: sh tools/package-release.sh --release "$GITHUB_REF_NAME"
+      - name: Exercise the packaged launchers
+        run: |
+          cd build/release
+          version="${GITHUB_REF_NAME#v}"
+          shasum -a 256 -c SHA256SUMS.txt
+          tar -xzf "memopier-${version}-macos-universal.tar.gz"
+          "./memopier-${version}-macos-universal/bin/memopier" demo --json
+          "./memopier-${version}-macos-universal/bin/memopier-writer" --version
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-release
+          path: |
+            build/release/*.tar.gz
+            build/release/memopier.rb
+            build/release/SHA256SUMS.txt
+          if-no-files-found: error
+  draft:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: macos-release
+          path: release
+      - name: Create draft for owner review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/docs"
+          cat > notes.md <<NOTES
+          MemoPier shares local Project Memory and optional session handoffs across Claude Code, Codex and Antigravity. See [Getting started]($base/getting-started.md) for installation, signature limitations and reversible setup.
+
+          ### Help wanted
+
+          * **More coding agents** — Cursor, OpenCode, Gemini CLI, Copilot CLI, Windsurf, Zed and others. Start with a workspace-bound MCP fixture using the [three-tier adapter guide]($base/contributing-agents.md).
+          * **Linux support** — Help port the nine platform-specific areas in the [Linux checklist]($base/porting-linux.md). A first contribution can isolate one dependency and add a regression test.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" release/* --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --draft --title "MemoPier $GITHUB_REF_NAME" --notes-file notes.md

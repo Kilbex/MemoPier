@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/Kilbex/Herdway",
+  "commit": "Kilbex/Herdway",
+  "files": [
+    "Parsing/FrontMatter.swift",
+    "Parsing/TOML.swift",
+    "Writes/OrderedJSON.swift",
+    "Writes/JSONSplice.swift",
+    "Writes/LineDiff.swift"
+  ]
+}

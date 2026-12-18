@@ -1,0 +1,32 @@
+name: Standalone
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/check-hygiene.py
+      - run: sh tools/build.sh
+      - run: swift test
+      - run: .build/release/memopier verify-resources
+      - run: .build/release/memopier demo --json
+      - name: Offline CLI and MCP qualification
+        working-directory: qualification
+        run: |
+          python3 -m unittest test_build test_work_notes test_project_memory test_memory_language test_include_names test_engine test_standalone
