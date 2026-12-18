@@ -64,7 +64,8 @@ class Standalone(unittest.TestCase):
             self.assertFalse((self.home / path).exists(), path)
 
     def test_corrupt_screening_rules_stop_setup_and_capture(self):
-        rules = self.cli.resolve().parent / 'MemoPier_MemoPierKit.bundle/Contents/Resources/RuleResources/secret-rules.json'
+        bundle = self.cli.resolve().parent / 'MemoPier_MemoPierKit.bundle'
+        rules, = bundle.rglob('RuleResources/secret-rules.json')
         # A syntactically valid subset still drops provider-specific checks.
         rules.write_text(json.dumps(json.loads(rules.read_text())[:1]))
         secret = 'npm_' + 'a' * 36

@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import tempfile
 
+from runtime_bundle import resource_directory
 from source_hash import source_hash
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,7 +20,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, default=None, help='Optional path to write verification receipt JSON')
     args = parser.parse_args()
-    resources = BUNDLE/'Contents/Resources'
+    resources = resource_directory(BUNDLE)
     verified = {}
     for folder in ['TokenizerResources', 'RuleResources', 'SelfTestResources', 'ThirdPartyNotices']:
         for source in (ROOT/'Sources'/folder).rglob('*'):

@@ -80,8 +80,16 @@ def identity(root, *, standalone=False):
     return dict(sourceHash=actual, commit=commit, sourceDirty=dirty)
 
 
+def resource_directory(bundle):
+    """Xcode and Swift Build use a macOS bundle. Native SwiftPM copies resources at its root."""
+    nested = bundle / 'Contents/Resources'
+    if not nested.is_dir() and (bundle / 'RuleResources').is_dir():
+        return bundle
+    return nested
+
+
 def verify(bundle, expected, metadata):
-    resources = bundle / 'Contents/Resources'
+    resources = resource_directory(bundle)
     actual = {str(p.relative_to(resources)): p for p in resources.rglob('*') if p.is_file()}
     if set(actual) != set(expected) | {'build-info.json'}:
         raise ValueError('Runtime resource allowlist mismatch: ' + str(sorted(set(actual) ^ (set(expected) | {'build-info.json'}))))
@@ -102,7 +110,7 @@ def prepare(root, bundle, *, standalone=False):
         for file in bundle.rglob(pattern):
             file.unlink()
     (bundle / 'build-info.json').unlink(missing_ok=True)
-    file = bundle / 'Contents/Resources/build-info.json'
+    file = resource_directory(bundle) / 'build-info.json'
     file.write_text(json.dumps(metadata, sort_keys=True) + '\n')
     file.chmod(0o644)
     verify(bundle, inventory(root), metadata)

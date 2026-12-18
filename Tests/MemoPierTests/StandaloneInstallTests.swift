@@ -93,7 +93,9 @@ final class StandaloneInstallTests: FixtureTest {
       XCTAssertEqual(report["tokenizer_counts"] as? [Int], [9, 7])
       XCTAssertEqual(report["secret_rules"] as? Int, TextSafety.addedSecretRuleCount)
       XCTAssertGreaterThan(TextSafety.addedSecretRuleCount, 0)
-      try write(bundle.appendingPathComponent("Contents/Resources/RuleResources/secret-rules.json"), "[]")
+      let rules = try XCTUnwrap(Bundle(url: bundle)?.url(
+        forResource: "secret-rules", withExtension: "json", subdirectory: "RuleResources"))
+      try write(rules, "[]")
       XCTAssertNotEqual(try verify().status, 0)
       try fm.removeItem(at: bundle)
     }

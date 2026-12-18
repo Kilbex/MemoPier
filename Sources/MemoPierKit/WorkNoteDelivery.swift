@@ -653,14 +653,21 @@ extension MemoryConnection {
       if let auditSurface { writerFields["surface"] = .string(auditSurface) }
       if auditSurface == "app_cli" { writerFields.merge(appCLIFields) { _, new in new } }
       // Counts only: what the list of earlier sessions held, and whether Claude Code's notes were named.
-      let detail: MemoryJSON = .object(writerFields.merging(["note": selected.map { .string($0.id) } ?? .null,
-        "outcome": .string(outcome), "stale": .bool(stale), "characters": .number(Double(text.count)),
-        "selection": .string(session != nil ? "session" : agent != nil ? "agent" : "default"),
-        "rows": .number(Double(listing.rows)), "rows_quoted": .number(Double(listing.rowsQuoted)),
-        "rows_same": .number(Double(listing.rowsSame)), "rows_reported": .number(Double(listing.rowsReported)),
-        "rows_last_said": .number(Double(listing.rowsLastSaid)), "rows_files_unknown": .number(Double(listing.rowsFilesUnknown)),
-        "abandoned_skipped": .number(Double(abandonedSkipped)), "claude_notes": .number(Double(claudeNotes)),
-        "ms": .number(Double(DispatchTime.now().uptimeNanoseconds - started) / 1_000_000)]) { _, new in new })
+      writerFields["note"] = selected.map { MemoryJSON.string($0.id) } ?? .null
+      writerFields["outcome"] = .string(outcome)
+      writerFields["stale"] = .bool(stale)
+      writerFields["characters"] = .number(Double(text.count))
+      writerFields["selection"] = .string(session != nil ? "session" : agent != nil ? "agent" : "default")
+      writerFields["rows"] = .number(Double(listing.rows))
+      writerFields["rows_quoted"] = .number(Double(listing.rowsQuoted))
+      writerFields["rows_same"] = .number(Double(listing.rowsSame))
+      writerFields["rows_reported"] = .number(Double(listing.rowsReported))
+      writerFields["rows_last_said"] = .number(Double(listing.rowsLastSaid))
+      writerFields["rows_files_unknown"] = .number(Double(listing.rowsFilesUnknown))
+      writerFields["abandoned_skipped"] = .number(Double(abandonedSkipped))
+      writerFields["claude_notes"] = .number(Double(claudeNotes))
+      writerFields["ms"] = .number(Double(DispatchTime.now().uptimeNanoseconds - started) / 1_000_000)
+      let detail = MemoryJSON.object(writerFields)
       if (try? manager.noteAudit("read.pickup", root: (try? WorkNoteRoot.resolve(path, home: locations.home))?.key, actor: actor, session: instanceID, detail: detail)) != true {
         // A busy refusal has already spent its admission budget. The existing
         // count-only fallback may use a free lock, but must not wait for it again.

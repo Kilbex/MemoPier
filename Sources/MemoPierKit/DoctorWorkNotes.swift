@@ -46,10 +46,10 @@ extension DoctorCommand {
       let excluded = hasProjectFolder ? (try? manager.workNotesExcluded(root: folder)) : nil
       let stored = status["stored"]?.number ?? 0
       let roots = status["roots"]?.number ?? 0
-      let busy = (status["pickups_by_outcome"]?["busy"]?.number ?? 0)
-        + (status["startup_by_outcome"]?["busy"]?.number ?? 0)
-        + (status["refusals"]?["busy"]?.number ?? 0)
-        + (status["refusals"]?["conflict"]?.number ?? 0)
+      var busy = status["pickups_by_outcome"]?["busy"]?.number ?? 0
+      busy += status["startup_by_outcome"]?["busy"]?.number ?? 0
+      busy += status["refusals"]?["busy"]?.number ?? 0
+      busy += status["refusals"]?["conflict"]?.number ?? 0
       result["enabled"] = .bool(enabled)
       result["excluded"] = excluded.map(MemoryJSON.bool) ?? .null
       result["stored"] = .number(stored)

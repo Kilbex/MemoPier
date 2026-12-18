@@ -12,6 +12,29 @@ from unittest.mock import patch
 
 
 class BuildProvenanceTests(unittest.TestCase):
+    def test_flat_and_nested_bundles_enforce_the_same_allowlist(self):
+        root = Path(__file__).resolve().parents[1]
+        with patch.object(sys, "path", [str(root / "tools"), *sys.path]):
+            from runtime_bundle import FOLDERS, inventory, prepare, verify
+
+        expected = inventory(root)
+        for layout in (".", "Contents/Resources"):
+            with self.subTest(layout=layout), tempfile.TemporaryDirectory() as temp:
+                bundle = Path(temp) / "MemoPier_MemoPierKit.bundle"
+                resources = bundle / layout
+                for folder in FOLDERS:
+                    shutil.copytree(root / "Sources" / folder, resources / folder)
+                metadata = prepare(root, bundle, standalone=True)
+                self.assertEqual(json.loads((resources / "build-info.json").read_text()), metadata)
+                extra = resources / "extra.txt"
+                extra.write_text("unexpected")
+                with self.assertRaisesRegex(ValueError, "allowlist mismatch"):
+                    verify(bundle, expected, metadata)
+                extra.unlink()
+                (resources / "RuleResources/secret-rules.json").write_text("[]")
+                with self.assertRaisesRegex(ValueError, "Unexpected runtime resource"):
+                    verify(bundle, expected, metadata)
+
     def test_source_archive_and_bottle_are_self_contained(self):
         tools = Path(__file__).resolve().parents[1] / "tools"
         with patch.object(sys, "path", [str(tools), *sys.path]):

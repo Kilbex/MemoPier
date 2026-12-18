@@ -585,8 +585,9 @@ class EngineTests(unittest.TestCase):
         f.cli("legacy", "install", "--apply")
         first = file.read_bytes()
         receipt = json.loads((f.data / "installation/receipt.json").read_text())
-        bundle = ROOT / ".build/release/MemoPier_MemoPierKit.bundle/Contents/Resources"
-        metadata = json.loads((bundle / "build-info.json").read_text())
+        bundle = ROOT / ".build/release/MemoPier_MemoPierKit.bundle"
+        receipt_file, = bundle.rglob("build-info.json")
+        metadata = json.loads(receipt_file.read_text())
         self.assertEqual(receipt.get("commit"), metadata["commit"])
         self.assertEqual(receipt["sourceDirty"], metadata["sourceDirty"])
         if (ROOT / ".git").exists() or metadata["commit"] is not None:
