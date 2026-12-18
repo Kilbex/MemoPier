@@ -174,21 +174,26 @@ final class TranscriptReaderTests: FixtureTest {
   }
 
   func testAntigravityTakesOnlyUserRequestAndPlannerResponseOnAllSurfaces() throws {
+    func toolCall(_ name: String, _ key: String, _ file: String) -> Row {
+      ["name": name, "args": [key: root.path + "/" + file]]
+    }
+    let calls = [
+      toolCall("write_to_file", "TargetFile", "alpha"),
+      toolCall("replace_file_content", "TargetFile", "beta"),
+      toolCall("multi_replace_file_content", "TargetFile", "beta"),
+      toolCall("write_file", "Path", "gamma"),
+      toolCall("edit_file", "Path", "delta"),
+    ]
+    let rows: [Row] = [
+      ["type": "USER_INPUT", "step_index": 0, "created_at": "2026-01-01T00:00:00Z",
+       "content": "<USER_REQUEST>\nFix it\n</USER_REQUEST>\n<ADDITIONAL_METADATA>hidden"],
+      ["type": "PLANNER_RESPONSE", "step_index": 1, "thinking": "hidden", "tool_calls": calls],
+      ["type": "GENERIC", "content": "hidden"],
+      ["type": "PLANNER_RESPONSE", "step_index": 2, "content": "Fixed."],
+      ["type": "PLANNER_RESPONSE", "step_index": 1, "content": "replayed"],
+    ]
     for (directory, surface) in [("antigravity", "desktop"), ("antigravity-cli", "terminal"), ("antigravity-ide", "ide")] {
-      let file = try log(".gemini/\(directory)/brain/conversation-1/.system_generated/logs/transcript.jsonl", [
-        ["type": "USER_INPUT", "step_index": 0, "created_at": "2026-01-01T00:00:00Z",
-         "content": "<USER_REQUEST>\nFix it\n</USER_REQUEST>\n<ADDITIONAL_METADATA>hidden"],
-        ["type": "PLANNER_RESPONSE", "step_index": 1, "thinking": "hidden", "tool_calls": [
-          ["name": "write_to_file", "args": ["TargetFile": root.path + "/alpha"]],
-          ["name": "replace_file_content", "args": ["TargetFile": root.path + "/beta"]],
-          ["name": "multi_replace_file_content", "args": ["TargetFile": root.path + "/beta"]],
-          ["name": "write_file", "args": ["Path": root.path + "/gamma"]],
-          ["name": "edit_file", "args": ["Path": root.path + "/delta"]],
-        ]],
-        ["type": "GENERIC", "content": "hidden"],
-        ["type": "PLANNER_RESPONSE", "step_index": 2, "content": "Fixed."],
-        ["type": "PLANNER_RESPONSE", "step_index": 1, "content": "replayed"],
-      ])
+      let file = try log(".gemini/\(directory)/brain/conversation-1/.system_generated/logs/transcript.jsonl", rows)
       XCTAssertNil(try WriterTranscriptReader.inspect(host: .antigravity, url: file, hook: nil))
       let result = try read(.antigravity, file, gravityHook("NO_TOOL_CALL"))
       XCTAssertEqual(result.fields["session"]?["surface"], .string(surface))
