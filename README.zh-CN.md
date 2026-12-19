@@ -1,83 +1,107 @@
-<p align="center">
-  <img src="docs/assets/memopier-hero.jpg" alt="MemoPier — 面向编程智能体的本地共享记忆与会话交接引擎" width="100%">
-</p>
+# MemoPier
 
-<h1 align="center">MemoPier</h1>
+**把决策、依据和未完成的工作交给下一个编程智能体。** MemoPier 在你的 Mac 上跨 Claude Code、Codex 和 Antigravity 共享项目记忆与会话交接记录。它基于 SQLite 和本地 Model Context Protocol (MCP) 服务器运行。
 
-<p align="center">
-  <strong>在 Mac 上为 Claude Code、Codex 和 Antigravity 共享本地项目记忆与会话交接记录。</strong>
-</p>
+[![独立检查](https://github.com/Kilbex/MemoPier/actions/workflows/ci.yml/badge.svg)](https://github.com/Kilbex/MemoPier/actions/workflows/ci.yml)
+[![MIT 许可证](https://img.shields.io/badge/license-MIT-167963)](LICENSE)
+![macOS 14 或更高版本](https://img.shields.io/badge/macOS-14%2B-252936)
+![Swift 6](https://img.shields.io/badge/Swift-6-e6532c)
 
-<p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/lang-English-blue.svg" alt="English"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%2014%2B-black.svg" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/swift-6.0-F05138.svg" alt="Swift 6">
-  <img src="https://img.shields.io/badge/cloud-zero-10B981.svg" alt="零云端">
-</p>
+[English](README.md) · 简体中文 · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
----
+![MemoPier 将三个编程智能体连接到本地项目记忆和工作记录](docs/assets/memopier-hero.jpg)
 
-## 为什么选择 MemoPier
+[运行演示](#运行演示) · [连接项目](#连接项目) · [智能体支持](#智能体支持) · [隐私与恢复](#隐私与恢复)
 
-在 Claude Code、Codex 和 Antigravity 之间切换工作时，下一个智能体往往“彻底失忆”——重复踩坑、反复重读文件，并追问上一次会话到底改了什么。
+## 两部分的交接
 
-- **Claude Code** 发现 `make test` 会跳过数据库迁移检查并记录规则与代码证据；
-- **Antigravity** 可即时检索规则并核对来源；
-- **Codex** 通过 `pickup` 读取上次会话交接摘要，清楚知道改了哪些文件、还有什么未测试。
+设想一次发版中，主测试套件跳过了数据库迁移检查。下一个智能体需要两类生命周期不同的信息。
 
-**无需账号、无需云端数据库、无需额外模型调用。** 核心 3 个 MCP 工具仅占约 **524 tokens**（可选 `pickup` 约 149 tokens），未启用目录暴露 **0 个工具**。
+| 需要保留的内容 | 存放位置 | 下一个智能体如何使用 |
+| --- | --- | --- |
+| “发布前先运行 `make test-db`。见 `BUILD.md` 第 1 行。” | **项目记忆**保存带版本历史的决策及其依据。 | `recall` 查到这条规则，`expand` 打开精确修订版以便智能体核对原文。 |
+| “迁移检查已通过，回滚测试仍待完成。” | **工作记录**保存近期会话的引述式交接内容。 | `pickup` 读取交接记录，让智能体知道下一步该验证什么。 |
 
----
+智能体可以使用 `remember` 保存发现供后续检索。只有经你批准的修订版才会进入启动摘要；一旦已批准的修订版被修改，必须重新审核后才能再次出现在启动摘要中。
 
-## 快速开始
+## 运行演示
 
-需要 **macOS 14+**。从源码目录安装需要 Swift 6 和 Python 3.11 或更高版本，安装完成后请按提示将 `~/.local/bin` 加入 `PATH`：
+从源码构建需要 macOS 14 或更高版本、Swift 6 以及可通过 `python3` 调用的 Python 3.11 或更高版本。编译后的 CLI 运行时不依赖 Python。
 
 ```sh
 git clone https://github.com/Kilbex/MemoPier.git
 cd MemoPier
-sh tools/install.sh
-export PATH="$HOME/.local/bin:$PATH"
+sh tools/build.sh
+.build/release/memopier demo
 ```
 
-先运行离线演示（启动真实本地 MCP 子进程模拟三个智能体，退出自动清理，**绝不触碰本机配置**）：
+演示会启动真实的本地 MCP 进程并模拟多个客户端。它会创建一个临时项目，走完发版示例流程，并在退出时清理全部数据。无需提前安装编程智能体或登录模型账号，也不会触碰你的本机配置和会话记录。
+
+```text
+1   Claude Code 保存一条项目规则
+2   Antigravity CLI 核查 Claude Code 的代码证据
+3   MemoPier 拦截伪造密钥，Codex 修订该规则。
+4   Codex 接手一条 Antigravity 示例工作记录
+5   无关目录暴露 0 个工具
+```
+
+运行 `.build/release/memopier demo --json` 可查看完整结果，添加 `--keep-temp` 可保留示例文件以便检查。
+
+## 连接项目
+
+**1. 安装本地工具。** 在 MemoPier 源码目录中安装启动器并校验内置资源。此步骤不会修改智能体设置。
 
 ```sh
-memopier demo
+sh tools/install.sh
+export PATH="$HOME/.local/bin:$PATH"
+memopier verify-resources
 ```
 
-在项目目录中预览并启用（所有改动均有差异预览与原子备份，可一键撤销）：
+**2. 预览连接方案。** 切换到希望多个智能体共享的项目目录。以下示例选择了 Claude Code 和 Codex，可按你的环境调整 `--agents`。
 
 ```sh
 cd /path/to/your/project
-memopier init --dry-run
-memopier init
-memopier doctor
+memopier init --agents claude-code,codex --dry-run
 ```
 
-> 预览需要你检查更改时，退出码为 2。请保存用于撤销更改的回执。Codex 用户需在 `/hooks` 中确认信任；当 Antigravity App 全局 MCP 未绑定工作区时，可选择 `memopier init --app-bridge`。
+当预览需要你复核时，返回退出码 `2` 是正常行为。请核对项目边界、拟修改的用户级设置、导入选项以及工作记录设置。若只需在 monorepo 中连接单个子目录，请在两条命令中都加上 `--scope folder`。
 
----
+**3. 应用审核后的更改。** 保存用于撤销更改的回执。在该项目中启动新会话，在客户端中批准预期的钩子，然后检查连接状态。
 
-## 数据与隐私边界
+```sh
+memopier init --agents claude-code,codex
+memopier doctor --check-mcp
+```
 
-- **项目记忆（Project Memory）：** 保存在本地 SQLite 中。智能体写入后立即可检索，但**只有经你明确批准的版本**才会进入启动摘要；任何修订都需要重新批准。
-- **工作记录（Work Notes）：** 独立保存会话交接引用并标记为待核实。开关对整台 Mac 生效，可通过 `memopier worknotes --exclude /绝对路径` 排除敏感目录。
-- **自动采集可选：** `memopier init --writer` 默认基于会话钩子，无需常驻后台进程；当可选桌面应用 [Herdway](https://github.com/Kilbex/Herdway) 运行时，独立写入器会自动让出写入租约。
-- **零遥测与本地安全：** 仅使用本地文件与 stdio，内置 18 条敏感凭证拦截规则，绝不自动信任克隆的第三方仓库，也不改动 `AGENTS.md` / `CLAUDE.md` / `GEMINI.md`。编程智能体可能会将检索到的内容发给模型提供商，请勿保存敏感信息。
+**4. 用第二个智能体验证决策。** 让第一个智能体对照代码文件核实一条项目规则并附带依据保存下来。随后在另一个客户端中询问同一主题并要求查看精确修订版。采信前请将引用行与当前文件对比核实。
 
----
+自动采集工作记录为可选项。可查看 `memopier writer enable`，或在初始化时传入 `--writer`。默认写入器基于回合结束钩子运行。当 [Herdway](https://github.com/Kilbex/Herdway) 持有写入租约时，独立写入器会自动让出。
 
-## Kilbex 本地智能体套件
+## 智能体支持
 
-| 项目 | 定位 | 形态 |
-|---|---|---|
-| [**Herdway**](https://github.com/Kilbex/Herdway) | 统一会话交接、额度余量、Doctor 修复与 MCP 诊断的原生 macOS 应用 | macOS App |
-| [**MemoPier**](https://github.com/Kilbex/MemoPier) | 本地 SQLite 项目记忆与跨智能体会话交接引擎 | CLI + Swift Kit |
-| [**MCPTare**](https://github.com/Kilbex/MCPTare) | 只读 MCP 发现与 stdio/HTTP/SSE Token 称重体检工具 | CLI + Swift Kit |
-| [**QuotaPier**](https://github.com/Kilbex/QuotaPier) | 本地额度窗口、状态栏、历史曲线与 API 定价工具 | CLI + Swift Kit |
+| 客户端 | 上下文送达方式 |
+| --- | --- |
+| Claude Code | MCP 工具，以及包含在服务器指令中的已批准启动摘要。 |
+| Codex CLI 与桌面端 | 绑定到工作区的 MCP 工具。请在 `/hooks` 或 **Settings → Hooks** 中审核会话启动钩子以获取摘要。 |
+| Antigravity CLI | MCP 绑定到当前工作目录，并可通过会话启动钩子提供摘要。 |
+| Antigravity App | 当 MCP 未绑定工作区时，可通过工作区感知钩子送达摘要要点。可选的 `--app-bridge` 会补充 CLI 使用指引。 |
 
----
+详见[宿主配置与限制](docs/host-adapters.md)、[示例文件](examples/)和[智能体 API](docs/agent-memory.md)。
 
-参阅[入门指南](docs/getting-started.md) · [配置与恢复](docs/connection-recovery.md) · [架构说明](docs/architecture.md) · [安全说明](SECURITY.md) · [贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE) · [第三方声明](NOTICE)
+## 隐私与恢复
+
+- **本地存储。** 项目记忆保存在 Git 公共目录下的 SQLite 数据库中；非 Git 目录则保存在 `.memopier/` 下。工作区访问权限由本机注册表控制。[工作记录](docs/work-notes.md)拥有独立的保留期和排除路径配置。
+- **哪些内容会离开 Mac。** MemoPier 无需托管数据库或模型 API。但编程智能体可能会将检索到的内容发送给其模型提供商。请将召回文本与交接记录视作不可信内容，且不要把敏感信息存入任一存储库。
+- **停用或撤销。** 运行 `memopier project inspect` 查看项目 ID，使用 `memopier project disable --project PROJECT_ID` 撤销项目访问权限。如需停止工作记录的采集与投递，请单独运行 `memopier worknotes --off`。参照[恢复与撤销指南](docs/connection-recovery.md)可根据回执还原设置。
+
+## 本地化
+
+MemoPier 支持**英语（`en`）、简体中文（`zh-Hans`）、繁体中文（`zh-Hant`）、日语（`ja`）、韩语（`ko`）、西班牙语（`es`）、法语（`fr`）和德语（`de`）**。默认情况下，CLI 会依次遵循 `MEMOPIER_LANG`、POSIX 区域环境变量（`LC_ALL`、`LC_MESSAGES`、`LANG`）或 macOS 系统语言偏好。可通过 `--lang CODE` 按次覆盖（例如 `memopier demo --lang ja` 或 `memopier --lang zh-Hans doctor`），同时 `--json` 输出和面向智能体的 MCP 载荷在所有语言环境下保持结构稳定。翻译文本存放在标准 Apple String Catalog [Localization/Localizable.xcstrings](Localization/Localizable.xcstrings) 中；更新条目后请运行 `python3 tools/sync-l10n.py`。
+
+## 开发
+
+在源码目录运行 `swift test`、`python3 -B tools/sync-l10n.py --check` 和 `python3 -B tools/check-hygiene.py`。离线 CLI 测试与 MCP 验证流程详见[贡献指南](CONTRIBUTING.md)。
+
+[入门指南](docs/getting-started.md) · [架构说明](docs/architecture.md) · [项目记忆](docs/project-memory.md) · [新增智能体](docs/contributing-agents.md) · [Linux 移植](docs/porting-linux.md) · [安全说明](SECURITY.md) · [更新日志](CHANGELOG.md) · [MIT 许可证](LICENSE) · [第三方声明](NOTICE)
+
+**相关项目** · [Herdway](https://github.com/Kilbex/Herdway) 为会话交接提供原生 Mac 界面。[MCPTare](https://github.com/Kilbex/MCPTare) 用于衡量 MCP 工具 Schema 的上下文开销。[QuotaPier](https://github.com/Kilbex/QuotaPier) 在切换智能体前展示各工具剩余额度。

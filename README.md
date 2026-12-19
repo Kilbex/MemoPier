@@ -6,7 +6,8 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-167963)](LICENSE)
 ![macOS 14 or later](https://img.shields.io/badge/macOS-14%2B-252936)
 ![Swift 6](https://img.shields.io/badge/Swift-6-e6532c)
-[简体中文](README.zh-CN.md)
+
+English · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
 ![MemoPier connects three coding agents to local project memory and work notes](docs/assets/memopier-hero.jpg)
 
@@ -93,9 +94,13 @@ See [host configuration and limitations](docs/host-adapters.md), [example files]
 - **What leaves the Mac.** MemoPier needs no hosted database or model API. A coding agent can send retrieved content to its provider. Treat recalled text and handoffs as untrusted, and keep sensitive material out of both stores.
 - **Stop or undo.** Check `memopier project inspect` for project IDs. Use `memopier project disable --project PROJECT_ID` to revoke project access. Run `memopier worknotes --off` separately to stop note capture and delivery. Follow [recovery and undo](docs/connection-recovery.md) to restore settings from receipts.
 
+## Localization
+
+MemoPier supports **English (`en`), Simplified Chinese (`zh-Hans`), Traditional Chinese (`zh-Hant`), Japanese (`ja`), Korean (`ko`), Spanish (`es`), French (`fr`), and German (`de`)**. By default the CLI follows `MEMOPIER_LANG`, POSIX locale variables (`LC_ALL`, `LC_MESSAGES`, `LANG`), or macOS language preferences. Pass `--lang CODE` to override per invocation (for example `memopier demo --lang ja` or `memopier --lang zh-Hans doctor`), while `--json` output and agent-facing MCP payloads stay schema-stable across locales. Translations live in the standard Apple String Catalog at [Localization/Localizable.xcstrings](Localization/Localizable.xcstrings); run `python3 tools/sync-l10n.py` after updating entries.
+
 ## Development
 
-Run `swift test` and `python3 -B tools/check-hygiene.py` from the checkout. The [contributor guide](CONTRIBUTING.md) covers offline CLI tests and MCP qualification.
+Run `swift test`, `python3 -B tools/sync-l10n.py --check` and `python3 -B tools/check-hygiene.py` from the checkout. The [contributor guide](CONTRIBUTING.md) covers offline CLI tests and MCP qualification.
 
 [Getting started](docs/getting-started.md) · [Architecture](docs/architecture.md) · [Project Memory](docs/project-memory.md) · [Add an agent](docs/contributing-agents.md) · [Linux porting](docs/porting-linux.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE) · [Third-party notices](NOTICE)
 
