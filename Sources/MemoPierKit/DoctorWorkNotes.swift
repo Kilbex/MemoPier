@@ -3,7 +3,7 @@ import MemoPierWire
 
 extension DoctorCommand {
   func workNotes() {
-    lines.append("\nWork Notes")
+    lines.append("\n" + MemoPierLocalization.string("Work Notes"))
     var result: [String: MemoryJSON] = [:]
     defer { report["work_notes"] = .object(result) }
     let file = manager.workNotesFile
@@ -33,11 +33,11 @@ extension DoctorCommand {
           """).first?["written"].flatMap(Double.init)
         if let last, last.isFinite {
           result["last_write"] = .number(last)
-          row("Last write", WorkNoteText.age(Date().timeIntervalSince1970 - last))
+          row(MemoPierLocalization.string("Last write"), WorkNoteText.age(Date().timeIntervalSince1970 - last))
         }
-        row("Storage", "worknotes.sqlite (\(mode ?? "unknown")\(journal == "wal" ? " WAL" : ""))")
+        row(MemoPierLocalization.string("Storage"), "worknotes.sqlite (\(mode ?? "unknown")\(journal == "wal" ? " WAL" : ""))")
       } else {
-        row("Storage", "No database yet")
+        row(MemoPierLocalization.string("Storage"), MemoPierLocalization.string("No database yet"))
       }
       // Reuse the production retention, root de-duplication, lag and refusal
       // calculations. In particular, busy reads may only have a fallback counter.
@@ -56,12 +56,12 @@ extension DoctorCommand {
       result["roots"] = .number(roots)
       result["busy_refusals_14d"] = .number(busy)
       result["put_lag_seconds"] = status["put_lag_seconds"] ?? .null
-      let policy = enabled ? "Enabled" : "Off"
-      let scope = excluded.map { $0 ? "excluded here" : "included here" } ?? "ineligible folder"
-      row("Status", "\(policy), \(scope) (\(Int(stored)) notes across \(Int(roots)) roots)")
-      if verbose || busy > 0 { row("Busy refusals", "\(Int(busy)) in 14 days") }
+      let policy = enabled ? MemoPierLocalization.string("Enabled") : MemoPierLocalization.string("Off")
+      let scope = excluded.map { $0 ? MemoPierLocalization.string("excluded here") : MemoPierLocalization.string("included here") } ?? MemoPierLocalization.string("ineligible folder")
+      row(MemoPierLocalization.string("Status"), MemoPierLocalization.format("%@, %@ (%lld notes across %lld roots)", policy, scope, Int(stored), Int(roots)))
+      if verbose || busy > 0 { row(MemoPierLocalization.string("Busy refusals"), MemoPierLocalization.format("%lld in 14 days", Int(busy))) }
       if let lag = status["put_lag_seconds"]?["median"]?.number {
-        row("Median write lag", String(format: "%.1f seconds", lag))
+        row(MemoPierLocalization.string("Median write lag"), String(format: "%.1f seconds", lag))
       }
     } catch {
       issue("worknotes_store", "worknotes.sqlite is unreadable or failed validation.",
@@ -108,13 +108,13 @@ extension DoctorCommand {
     } else {
       let stopped = configured != nil || ["stopped", "gone"].contains(status["state"]?.string ?? "")
       state = stopped ? "stopped" : "not_configured"
-      description = stopped ? "\(owner ?? "memopier-writer") stopped" : "Not configured"
+      description = stopped ? "\(owner ?? "memopier-writer") stopped" : MemoPierLocalization.string("Not configured")
       if enabled {
         issue("writer_" + state, "Automatic work note capture is \(stopped ? "stopped" : "not configured").",
               "Open Herdway or review memopier writer enable.")
       }
     }
-    row("Writer", description)
+    row(MemoPierLocalization.string("Writer"), description)
     return .object(["state": .string(state), "writer": status["writer"] ?? .null,
                     "mode": mode.map(MemoryJSON.string) ?? .null, "since": status["since"] ?? .null])
   }

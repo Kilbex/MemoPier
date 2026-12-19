@@ -25,7 +25,7 @@ extension DoctorCommand {
               "Check MemoPierControl/connections.json.", error: true)
       }
     }
-    lines.append("\nCoding Agents")
+    lines.append("\n" + MemoPierLocalization.string("Coding Agents"))
     report["agents"] = .array(global.map { status in
       let host = status.agent
       let records = local.filter { $0.agent == host }.sorted { ($0.lastSeen ?? 0) > ($1.lastSeen ?? 0) }
@@ -44,7 +44,7 @@ extension DoctorCommand {
         case .antigravity: configuration = AgentConfiguration.antigravity(locations, project: nil).0
         }
       }
-      let setup = "Run memopier init --agents \(host.rawValue) and review the changes."
+      let setup = MemoPierLocalization.format("Run memopier init --agents %@ and review the changes.", host.rawValue)
       let current = effective?.configuration ?? configuration
       let state = effective?.state ?? status.state
       var item: [String: MemoryJSON] = [
@@ -75,7 +75,7 @@ extension DoctorCommand {
                                    "configurationSource": .string(path)])
       }
       if current == "absent", detected {
-        issue("not_configured", "\(host.displayName) is installed but has no MemoPier connection.", setup)
+        issue("not_configured", MemoPierLocalization.format("%@ is installed but has no MemoPier connection.", host.displayName), setup)
       }
       let app = status.appStatus
       let appOnly = host == .antigravity && !detector.antigravityCLI && (app != nil || detector.antigravityApp)
@@ -126,7 +126,7 @@ extension DoctorCommand {
       if detected, status.hookState != "not_required" { details.append("startup hook " + status.hookState) }
       let title = host == .antigravity ? "Antigravity CLI" : host.displayName
       let label = (!detected && current == "absent") || appOnly
-        ? "Not detected" : state.replacingOccurrences(of: "_", with: " ").capitalized
+        ? MemoPierLocalization.string("Not detected") : state.replacingOccurrences(of: "_", with: " ").capitalized
       if appOnly { details = [] }
       row(title, label + (details.isEmpty ? "" : " (" + details.joined(separator: ", ") + ")"))
       if verbose { row("  Settings", display(effective?.configurationSource ?? source)) }
@@ -135,7 +135,7 @@ extension DoctorCommand {
         item["cliDetected"] = .bool(detector.antigravityCLI)
         item["appStatus"] = app.map(MemoryJSON.string) ?? .null
         item["lastAppCLIRead"] = status.lastAppCLIRead.map(MemoryJSON.number) ?? .null
-        row("Antigravity App", app ?? (detector.antigravityApp ? "No handshake observed" : "Not detected"))
+        row("Antigravity App", app ?? (detector.antigravityApp ? MemoPierLocalization.string("No handshake observed") : MemoPierLocalization.string("Not detected")))
         if let app, status.readUnavailableReason != nil {
           issue("app_unbound", "Antigravity App has unbound MCP. \(app)",
                 "Review memopier init --agents antigravity --app-bridge for workspace access.")
@@ -197,7 +197,7 @@ extension DoctorCommand {
   }
 
   func probe() {
-    lines.append("\nLive MCP")
+    lines.append("\n" + MemoPierLocalization.string("Live MCP"))
     do {
       // A fixed, pipe-sized input avoids staging any file in the working directory.
       // Never execute a path read from agent configuration or a repository.
@@ -227,11 +227,11 @@ extension DoctorCommand {
             Set(names).subtracting(["pickup"]) == projectTools else {
         throw MPError.invalid("Invalid tool list")
       }
-      row("Tools", (names.isEmpty ? "None" : names.joined(separator: ", ")) + " (\(Int(ms.rounded())) ms cold)")
+      row(MemoPierLocalization.string("Tools"), (names.isEmpty ? MemoPierLocalization.string("None") : names.joined(separator: ", ")) + " (\(Int(ms.rounded())) ms cold)")
       report["mcp"] = .object(["ok": .bool(true), "tools": .array(names.map(MemoryJSON.string)), "cold_ms": .number(ms)])
     } catch {
       report["mcp"] = .object(["ok": .bool(false)])
-      row("Handshake", "Failed")
+      row(MemoPierLocalization.string("Handshake"), MemoPierLocalization.string("Failed"))
       issue("mcp", "The live MCP probe failed.", "Check the project binding and run memopier verify-resources.", error: true)
     }
   }

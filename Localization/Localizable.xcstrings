@@ -1,0 +1,5414 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "\nDone. %@ Your agent settings were left untouched.\nNext, run cd <your-repo> && memopier init": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nDone. %@ Your agent settings were left untouched.\nNext, run cd <your-repo> && memopier init"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\n完成。%@ 您的智能体配置未被修改。\n下一步：运行 cd <your-repo> && memopier init"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\n完成。%@ 您的代理設定未被更動。\n下一步：執行 cd <your-repo> && memopier init"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\n完了。%@ エージェント設定は一切変更されていません。\n次に cd <your-repo> && memopier init を実行してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\n완료되었습니다. %@ 에이전트 설정은 전혀 변경되지 않았습니다.\n다음 단계로 cd <your-repo> && memopier init을 실행하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nListo. %@ Su configuración de agentes quedó intacta.\nA continuación, ejecute cd <your-repo> && memopier init"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nTerminé. %@ Vos réglages d'agents n'ont pas été modifiés.\nEnsuite, exécutez cd <your-repo> && memopier init"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\nFertig. %@ Ihre Agenten-Einstellungen blieben unverändert.\nFühren Sie als Nächstes cd <your-repo> && memopier init aus."
+          }
+        }
+      }
+    },
+    " (stable symlink)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (stable symlink)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（稳定符号链接）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（穩定符號連結）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（安定シンボリックリンク）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (안정적 심볼릭 링크)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (enlace simbólico estable)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (lien symbolique stable)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (stabiler Symlink)"
+          }
+        }
+      }
+    },
+    "%@ (%lld %@, %lld %@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%lld %@, %lld %@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@（%2$lld 个%3$@，%4$lld 个%5$@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@（%2$lld 個%3$@，%4$lld 個%5$@）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@（%3$@ %2$lld 件、%5$@ %4$lld 件）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (%3$@ %2$lld개, %5$@ %4$lld개)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (%2$lld %3$@, %4$lld %5$@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (%2$lld %3$@, %4$lld %5$@)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (%2$lld %3$@, %4$lld %5$@)"
+          }
+        }
+      }
+    },
+    "%@ is installed but has no MemoPier connection.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is installed but has no MemoPier connection."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安装 %@，但尚未连接到 MemoPier。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已安裝 %@，但尚未連線至 MemoPier。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ はインストール済みですが MemoPier と未接続です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@이(가) 설치되어 있지만 MemoPier에 연결되지 않았습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está instalado pero no tiene conexión con MemoPier."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ est installé mais n'est pas connecté à MemoPier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist installiert, aber nicht mit MemoPier verbunden."
+          }
+        }
+      }
+    },
+    "%@, %@ (%lld notes across %lld roots)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@ (%lld notes across %lld roots)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，%2$@（共 %3$lld 条记录，覆盖 %4$lld 个目录）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，%2$@（共 %3$lld 條紀錄，涵蓋 %4$lld 個目錄）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@、%2$@（%4$lld ルートに計 %3$lld 件のノート）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ (%4$lld개 루트에 총 %3$lld개 노트)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ (%3$lld notas en %4$lld raíces)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ (%3$lld notes sur %4$lld racines)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@ (%3$lld Notizen über %4$lld Wurzeln)"
+          }
+        }
+      }
+    },
+    "%lld in 14 days": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in 14 days"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "14 天内 %lld 次"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "14 天內 %lld 次"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "14 日間で %lld 回"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "14일간 %lld회"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld en 14 días"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld en 14 jours"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld in 14 Tagen"
+          }
+        }
+      }
+    },
+    "%lld of %lld readable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld readable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld 可读"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld 可讀"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld 件中 %1$lld 件が読み取り可能"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld개 중 %1$lld개 읽기 가능"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld legibles"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld sur %2$lld lisibles"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld von %2$lld lesbar"
+          }
+        }
+      }
+    },
+    "%lld startup, %lld recall-only, %lld drafts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld startup, %lld recall-only, %lld drafts"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 条启动摘要，%2$lld 条仅检索，%3$lld 条草稿"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 條啟動摘要，%2$lld 條僅檢索，%3$lld 條草稿"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動時 %1$lld 件、検索専用 %2$lld 件、下書き %3$lld 件"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작 %1$lld개, 검색 전용 %2$lld개, 초안 %3$lld개"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de inicio, %2$lld solo recall, %3$lld borradores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld au démarrage, %2$lld en rappel seul, %3$lld brouillons"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Start, %2$lld nur recall, %3$lld Entwürfe"
+          }
+        }
+      }
+    },
+    "Action Needed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action Needed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建议处理"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建議處理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対応が必要"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "조치 필요"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acción requerida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action requise"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handlungsbedarf"
+          }
+        }
+      }
+    },
+    "Already initialized.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already initialized."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已初始化。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已初始化。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すでに初期化されています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이미 초기화되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya está inicializado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjà initialisé."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereits initialisiert."
+          }
+        }
+      }
+    },
+    "An unrelated folder exposes zero tools": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An unrelated folder exposes zero tools"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无关目录暴露 0 个工具"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無關資料夾暴露 0 個工具"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無関係なフォルダにはツールを一切公開しない"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무관한 폴더에는 도구 0개 노출"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carpeta no relacionada expone cero herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un dossier non lié n'expose aucun outil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein nicht verknüpfter Ordner stellt null Tools bereit"
+          }
+        }
+      }
+    },
+    "Antigravity CLI checks Claude Code’s evidence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI checks Claude Code’s evidence"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI 核查 Claude Code 的代码证据"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI 核對 Claude Code 的程式碼證據"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI が Claude Code の根拠を確認"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI가 Claude Code의 근거 확인"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI verifica la evidencia de Claude Code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI vérifie les preuves de Claude Code"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antigravity CLI prüft die Belege von Claude Code"
+          }
+        }
+      }
+    },
+    "Automatic capture mode — %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic capture mode — %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动捕获模式 — %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動擷取模式 — %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動記録モード — %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동 캡처 모드 — %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de captura automática — %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode de capture automatique — %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatischer Erfassungsmodus — %@"
+          }
+        }
+      }
+    },
+    "Binary": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binary"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可执行文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行檔"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バイナリ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "바이너리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binario"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binaire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binärdatei"
+          }
+        }
+      }
+    },
+    "Busy refusals": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busy refusals"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁忙拒绝"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "鎖定忙碌拒絕"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビジー拒否"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잠금 대기 거부"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechazos por ocupación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refus pour occupation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ablehnungen wegen Sperre"
+          }
+        }
+      }
+    },
+    "Cancelled. No changes made.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelled. No changes made."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已取消，未做任何更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已取消，未做任何變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセルしました。変更は行われていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "취소되었습니다. 변경된 사항이 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelado. No se realizaron cambios."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulé. Aucune modification effectuée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgebrochen. Keine Änderungen vorgenommen."
+          }
+        }
+      }
+    },
+    "Canonical Store": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canonical Store"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "规范存储"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "規範儲存"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正規ストア"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정규 저장소"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacén canónico"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stockage canonique"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanonischer Speicher"
+          }
+        }
+      }
+    },
+    "Check connections with memopier doctor.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check connections with memopier doctor."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行 memopier doctor 检查连接状态。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行 memopier doctor 檢查連線狀態。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier doctor で接続状態を確認してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier doctor로 연결 상태를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compruebe las conexiones con memopier doctor."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez les connexions avec memopier doctor."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen Sie die Verbindungen mit memopier doctor."
+          }
+        }
+      }
+    },
+    "Claude Code saves a project rule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code saves a project rule"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code 保存一条项目规则"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code 儲存一條專案規則"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code がプロジェクトルールを保存"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code가 프로젝트 규칙 저장"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code guarda una regla del proyecto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code enregistre une règle de projet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude Code speichert eine Projektregel"
+          }
+        }
+      }
+    },
+    "Codex picks up a sample Antigravity note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex picks up a sample Antigravity note"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex 接手一条 Antigravity 示例工作记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex 接手一條 Antigravity 範例工作紀錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex が Antigravity のサンプル作業ノートを引き継ぐ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex가 샘플 Antigravity 작업 노트 인계"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex recoge una nota de ejemplo de Antigravity"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex récupère une note d'exemple d'Antigravity"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codex übernimmt eine Beispiel-Arbeitsnotiz von Antigravity"
+          }
+        }
+      }
+    },
+    "Coding Agents": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coding Agents"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编程智能体"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程式代理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コーディングエージェント"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "코딩 에이전트"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentes de programación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agents de code"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coding-Agenten"
+          }
+        }
+      }
+    },
+    "Control Directory": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Control Directory"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制目录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制目錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "制御ディレクトリ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제어 디렉터리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Directorio de control"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Répertoire de contrôle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steuerverzeichnis"
+          }
+        }
+      }
+    },
+    "Current Folder (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Folder (%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前目录（%@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前資料夾（%@）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のフォルダ（%@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 폴더 (%@)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carpeta actual (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier actuel (%@)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Ordner (%@)"
+          }
+        }
+      }
+    },
+    "Demo data kept at %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo data kept at %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示数据保留在 %@。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "示範資料保留於 %@。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デモデータは %@ に保持されました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데모 데이터가 %@에 보관되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de demostración conservados en %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données de démo conservées dans %@."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo-Daten wurden unter %@ behalten."
+          }
+        }
+      }
+    },
+    "Demo data removed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo data removed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示数据已清理。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "示範資料已清理。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デモデータを削除しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데모 데이터가 삭제되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de demostración eliminados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données de démo supprimées."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo-Daten entfernt."
+          }
+        }
+      }
+    },
+    "Disabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disabled"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已禁用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無効"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비활성화됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deshabilitado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deaktiviert"
+          }
+        }
+      }
+    },
+    "Enabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enabled"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已启用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已啟用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有効"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "활성화됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilitado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiviert"
+          }
+        }
+      }
+    },
+    "Errors": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errors"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存在错误"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存在錯誤"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラーあり"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류 발생"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreurs"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실패"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "For automatic handoffs, run memopier writer enable or open Herdway.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For automatic handoffs, run memopier writer enable or open Herdway."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需自动交接记录，请运行 memopier writer enable 或打开 Herdway。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需自動交接紀錄，請執行 memopier writer enable 或開啟 Herdway。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動引き継ぎを利用するには memopier writer enable を実行するか Herdway を開いてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동 인계를 사용하려면 memopier writer enable을 실행하거나 Herdway를 여세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para entregas automáticas, ejecute memopier writer enable o abra Herdway."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour des relais automatiques, exécutez memopier writer enable ou ouvrez Herdway."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für automatische Übergaben führen Sie memopier writer enable aus oder öffnen Sie Herdway."
+          }
+        }
+      }
+    },
+    "Git Safety": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Safety"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 安全检查"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 安全檢查"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 安全性"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 안전성"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguridad Git"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sécurité Git"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git-Sicherheit"
+          }
+        }
+      }
+    },
+    "Handshake": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handshake"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "握手"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交握"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ハンドシェイク"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핸드셰이크"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Negociación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poignée de main"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Handshake"
+          }
+        }
+      }
+    },
+    "Healthy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Healthy"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "健康"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "健康"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正常"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정상"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saludable"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sain"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesund"
+          }
+        }
+      }
+    },
+    "Imported %lld Claude notes for recall only.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld Claude notes for recall only."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入 %lld 条 Claude 笔记（仅用于检索）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匯入 %lld 條 Claude 筆記（僅用於檢索）。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件の Claude ノートを検索専用として取り込みました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개의 Claude 노트를 검색 전용으로 가져왔습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se importaron %lld notas de Claude solo para recuperación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld notes Claude importées en rappel seul."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Claude-Notizen nur für recall importiert."
+          }
+        }
+      }
+    },
+    "Included projects": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Included projects"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联项目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關聯專案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "関連プロジェクト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "포함된 프로젝트"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyectos incluidos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projets inclus"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingebundene Projekte"
+          }
+        }
+      }
+    },
+    "Installation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装环境"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝環境"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치 환경"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation"
+          }
+        }
+      }
+    },
+    "Last write": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last write"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近写入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近寫入"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終書き込み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 쓰기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última escritura"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière écriture"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzter Schreibvorgang"
+          }
+        }
+      }
+    },
+    "Live MCP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live MCP"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时 MCP 检测"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即時 MCP 檢測"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブ MCP"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실시간 MCP"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP en vivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MCP en direct"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-MCP"
+          }
+        }
+      }
+    },
+    "Loaded (%lld secret rules, tokenizer OK)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loaded (%lld secret rules, tokenizer OK)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已加载（%lld 条敏感凭证规则，分词器正常）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已載入（%lld 條敏感憑證規則，分詞器正常）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込み済み（シークレットルール %lld 件、トークナイザ正常）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로드됨 (시크릿 규칙 %lld개, 토크나이저 정상)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargado (%lld reglas de secretos, tokenizador correcto)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargé (%lld règles de secrets, tokenizer OK)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geladen (%lld Geheimnisregeln, Tokenizer OK)"
+          }
+        }
+      }
+    },
+    "Mac-wide Work Notes off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-wide Work Notes off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全机工作记录：已关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全機工作紀錄：已關閉"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 全体の作業ノート: オフ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 전체 작업 노트: 꺼짐"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas de trabajo en todo el Mac: desactivadas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes de travail sur tout le Mac : désactivées"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-weite Arbeitsnotizen: aus"
+          }
+        }
+      }
+    },
+    "Mac-wide Work Notes on": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-wide Work Notes on"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全机工作记录：已开启"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全機工作紀錄：已開啟"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 全体の作業ノート: オン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 전체 작업 노트: 켜짐"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas de trabajo en todo el Mac: activadas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes de travail sur tout le Mac : activées"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac-weite Arbeitsnotizen: ein"
+          }
+        }
+      }
+    },
+    "Median write lag": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Median write lag"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入延迟中位数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入延遲中位數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き込み遅延中央値"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "쓰기 지연 중앙값"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latencia media de escritura"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latence médiane d'écriture"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mediane Schreibverzögerung"
+          }
+        }
+      }
+    },
+    "MemoPier  /  Ledger release check\nReal local MCP server, simulated agents, temporary data.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger release check\nReal local MCP server, simulated agents, temporary data."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger 发布检查\n真实本地 MCP 服务器、模拟智能体与临时数据。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger 發佈檢查\n真實本機 MCP 伺服器、模擬代理與臨時資料。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger リリース確認\n実際のローカル MCP サーバー、模擬エージェント、一時データで実行します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger 릴리스 점검\n실제 로컬 MCP 서버, 시뮬레이션 에이전트, 임시 데이터로 실행됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Verificación de lanzamiento de Ledger\nServidor MCP local real, agentes simulados y datos temporales."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Vérification de version Ledger\nVrai serveur MCP local, agents simulés, données temporaires."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier  /  Ledger-Release-Prüfung\nEchter lokaler MCP-Server, simulierte Agenten, temporäre Daten."
+          }
+        }
+      }
+    },
+    "MemoPier Doctor (v%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier Doctor (v%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier 诊断工具 (v%@)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier 診斷工具 (v%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier ドクター (v%@)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier 진단 (v%@)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier Doctor (v%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier Doctor (v%@)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier Doctor (v%@)"
+          }
+        }
+      }
+    },
+    "MemoPier rejects a fake key. Codex revises the rule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier rejects a fake key. Codex revises the rule."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier 拦截伪造密钥，Codex 修订该规则。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier 攔截偽造金鑰，Codex 修訂該規則。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier が偽のキーを拒否し、Codex がルールを改訂"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier가 가짜 키를 차단하고 Codex가 규칙 개정"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier rechaza una clave falsa. Codex revisa la regla."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier rejette une fausse clé. Codex révise la règle."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier lehnt einen gefälschten Schlüssel ab. Codex überarbeitet die Regel."
+          }
+        }
+      }
+    },
+    "Memories": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memories"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记忆条目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記憶項目"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メモリ件数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메모리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memorias"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Souvenirs"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einträge"
+          }
+        }
+      }
+    },
+    "Missing or corrupt": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing or corrupt"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺失或已损坏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遺失或已損毀"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欠落または破損"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "누락되었거나 손상됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausente o dañado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manquant ou corrompu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlt oder beschädigt"
+          }
+        }
+      }
+    },
+    "Missing value for %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing value for %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选项 %@ 缺少参数值"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選項 %@ 缺少參數值"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ の値が不足しています"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@의 값이 누락되었습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta el valor para %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valeur manquante pour %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlender Wert für %@"
+          }
+        }
+      }
+    },
+    "Needs attention": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs attention"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要关注"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要關注"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要確認"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주의 필요"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requiere atención"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attention requise"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufmerksamkeit erforderlich"
+          }
+        }
+      }
+    },
+    "No changes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No changes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更はありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경 사항이 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin cambios."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun changement."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Änderungen."
+          }
+        }
+      }
+    },
+    "No database yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No database yet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未创建数据库"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未建立資料庫"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データベース未作成"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 데이터베이스 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún sin base de datos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de base de données"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Datenbank"
+          }
+        }
+      }
+    },
+    "No handshake observed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No handshake observed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未观测到握手"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未觀測到交握"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ハンドシェイク未観測"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핸드셰이크 미관측"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin negociación observada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune poignée de main observée"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Handshake beobachtet"
+          }
+        }
+      }
+    },
+    "No tracked memory artifacts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tracked memory artifacts"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无被 Git 追踪的记忆产物"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無被 Git 追蹤的記憶產物"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 追跡下のメモリファイルなし"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git으로 추적 중인 메모리 아티팩트 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin artefactos de memoria rastreados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun artefact mémoire suivi par Git"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine verfolgten Speicher-Artefakte"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "なし"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine"
+          }
+        }
+      }
+    },
+    "Not configured": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not configured"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未配置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未設定"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未設定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미구성"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin configurar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non configuré"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht konfiguriert"
+          }
+        }
+      }
+    },
+    "Not detected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not detected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未偵測到"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未検出"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감지되지 않음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No detectado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non détecté"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht erkannt"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已關閉"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "꺼짐"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus"
+          }
+        }
+      }
+    },
+    "Preview only. No changes made.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview only. No changes made."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅预览，未做任何更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅預覽，未做任何變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレビューのみです。変更は行われていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미리보기 전용입니다. 변경된 사항이 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo vista previa. No se realizaron cambios."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu uniquement. Aucune modification effectuée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur Vorschau. Keine Änderungen vorgenommen."
+          }
+        }
+      }
+    },
+    "Project %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projet %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt %@"
+          }
+        }
+      }
+    },
+    "Project %@ (Git branch %@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project %@ (Git branch %@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目 %1$@（Git 分支 %2$@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案 %1$@（Git 分支 %2$@）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト %1$@（Git ブランチ %2$@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 %1$@ (Git 브랜치 %2$@)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto %1$@ (rama Git %2$@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projet %1$@ (branche Git %2$@)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt %1$@ (Git-Branch %2$@)"
+          }
+        }
+      }
+    },
+    "Project ID %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project ID %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目 ID %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案 ID %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト ID %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 ID %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID del proyecto %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID du projet %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt-ID %@"
+          }
+        }
+      }
+    },
+    "Project Memory": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目记忆"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案記憶"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria del proyecto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mémoire de projet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektgedächtnis"
+          }
+        }
+      }
+    },
+    "Project Memory enabled.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory enabled."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目记忆已启用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案記憶已啟用。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリを有効化しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리가 활성화되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria del proyecto habilitada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mémoire de projet activée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektgedächtnis aktiviert."
+          }
+        }
+      }
+    },
+    "Project Memory enabled. Some settings need review.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory enabled. Some settings need review."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目记忆已启用，部分设置需要人工复核。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案記憶已啟用，部分設定需要人工檢視。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリを有効化しました。一部の設定は確認が必要です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리가 활성화되었습니다. 일부 설정은 검토가 필요합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria del proyecto habilitada. Algunos ajustes requieren revisión."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mémoire de projet activée. Certains réglages nécessitent une vérification."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektgedächtnis aktiviert. Einige Einstellungen müssen geprüft werden."
+          }
+        }
+      }
+    },
+    "Project Memory is already enabled.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory is already enabled."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目记忆已处于启用状态。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案記憶已處於啟用狀態。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリはすでに有効です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리가 이미 활성화되어 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria del proyecto ya está habilitada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mémoire de projet est déjà activée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Projektgedächtnis ist bereits aktiviert."
+          }
+        }
+      }
+    },
+    "Project Memory is disabled.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory is disabled."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目记忆已禁用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "專案記憶已停用。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリは無効です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리가 비활성화되어 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria del proyecto está deshabilitada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mémoire de projet est désactivée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Projektgedächtnis ist deaktiviert."
+          }
+        }
+      }
+    },
+    "Project Memory is not configured here.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory is not configured here."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前目录尚未配置项目记忆。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前資料夾尚未設定專案記憶。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダではプロジェクトメモリが設定されていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 폴더에는 프로젝트 메모리가 구성되어 있지 않습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria del proyecto no está configurada aquí."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mémoire de projet n'est pas configurée ici."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Projektgedächtnis ist hier nicht konfiguriert."
+          }
+        }
+      }
+    },
+    "Project Memory is off there, and Work Notes are off.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Memory is off there, and Work Notes are off."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该目录未启用项目记忆，且工作记录已关闭。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "該資料夾未啟用專案記憶，且工作紀錄已關閉。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "そのフォルダではプロジェクトメモリも作業ノートもオフです。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "해당 폴더에서는 프로젝트 메모리와 작업 노트가 모두 꺼져 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria del proyecto y las notas de trabajo están desactivadas allí."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mémoire de projet et les notes de travail y sont désactivées."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektgedächtnis und Arbeitsnotizen sind dort deaktiviert."
+          }
+        }
+      }
+    },
+    "Resource Bundle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resource Bundle"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "资源包"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "資源套件"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リソースバンドル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "리소스 번들"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paquete de recursos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lot de ressources"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ressourcenpaket"
+          }
+        }
+      }
+    },
+    "Run memopier init --agents %@ and review the changes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run memopier init --agents %@ and review the changes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请运行 memopier init --agents %@ 并审核更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請執行 memopier init --agents %@ 並檢視變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init --agents %@ を実行して変更を確認してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init --agents %@를 실행하고 변경 사항을 검토하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecute memopier init --agents %@ y revise los cambios."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécutez memopier init --agents %@ et vérifiez les modifications."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Führen Sie memopier init --agents %@ aus und prüfen Sie die Änderungen."
+          }
+        }
+      }
+    },
+    "Run memopier init in this folder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run memopier init in this folder."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在此目录中运行 memopier init。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在此資料夾中執行 memopier init。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダで memopier init を実行してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 폴더에서 memopier init을 실행하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecute memopier init en esta carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécutez memopier init dans ce dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Führen Sie memopier init in diesem Ordner aus."
+          }
+        }
+      }
+    },
+    "Run memopier init interactively or add --yes to apply the reviewed changes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run memopier init interactively or add --yes to apply the reviewed changes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请以交互方式运行 memopier init，或添加 --yes 应用已审核的更改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請以互動方式執行 memopier init，或加上 --yes 套用已檢視的變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対話モードで memopier init を実行するか、--yes を付けて確認済みの変更を適用してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화형으로 memopier init을 실행하거나 --yes를 추가해 검토한 변경 사항을 적용하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecute memopier init de forma interactiva o añada --yes para aplicar los cambios revisados."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécutez memopier init de manière interactive ou ajoutez --yes pour appliquer les changements vérifiés."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Führen Sie memopier init interaktiv aus oder fügen Sie --yes hinzu, um die geprüften Änderungen anzuwenden."
+          }
+        }
+      }
+    },
+    "Standalone writer disabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standalone writer disabled"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "独立写入器未启用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "獨立寫入器未啟用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スタンドアロンライターは無効"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "독립 실행형 라이터 비활성화됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritor independiente deshabilitado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistreur autonome désactivé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eigenständiger Writer deaktiviert"
+          }
+        }
+      }
+    },
+    "Start a new agent session in this folder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start a new agent session in this folder."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在此目录中启动一个新的智能体会话。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在此資料夾中啟動新的代理工作階段。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダで新しいエージェントセッションを開始してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 폴더에서 새 에이전트 세션을 시작하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicie una nueva sesión del agente en esta carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démarrez une nouvelle session d'agent dans ce dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten Sie eine neue Agenten-Sitzung in diesem Ordner."
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ステータス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상태"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statut"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "Storage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ストレージ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장소"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacenamiento"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stockage"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher"
+          }
+        }
+      }
+    },
+    "Store %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Store %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储路径 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存路徑 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ストア %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장소 %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacén %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stockage %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher %@"
+          }
+        }
+      }
+    },
+    "To enable it, run memopier init in this folder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To enable it, run memopier init in this folder."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需启用，请在此目录中运行 memopier init。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如需啟用，請在此資料夾中執行 memopier init。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有効にするには、このフォルダで memopier init を実行してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "활성화하려면 이 폴더에서 memopier init을 실행하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para habilitarla, ejecute memopier init en esta carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour l'activer, exécutez memopier init dans ce dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um es zu aktivieren, führen Sie memopier init in diesem Ordner aus."
+          }
+        }
+      }
+    },
+    "Tools": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tools"
+          }
+        }
+      }
+    },
+    "Undone %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undone %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已撤销 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已復原 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ を取り消しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 실행 취소됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deshecho %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ annulé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ rückgängig gemacht"
+          }
+        }
+      }
+    },
+    "Unknown language '%@'. Supported languages: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown language '%@'. Supported languages: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知语言“%1$@”。支持的语言：%2$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知語言「%1$@」。支援的語言：%2$@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明な言語 '%1$@' です。対応言語: %2$@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알 수 없는 언어 '%1$@'입니다. 지원 언어: %2$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma desconocido '%1$@'. Idiomas compatibles: %2$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue inconnue « %1$@ ». Langues prises en charge : %2$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannte Sprache „%1$@“. Unterstützte Sprachen: %2$@"
+          }
+        }
+      }
+    },
+    "Unknown option %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown option %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知选项 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知選項 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明なオプション %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "알 수 없는 옵션 %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opción desconocida %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Option inconnue %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannte Option %@"
+          }
+        }
+      }
+    },
+    "Unregistered": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unregistered"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未注册"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未註冊"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未登録"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미등록"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin registrar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non enregistré"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht registriert"
+          }
+        }
+      }
+    },
+    "Welcome to MemoPier (v%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to MemoPier (v%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 MemoPier (v%@)"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "歡迎使用 MemoPier (v%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier (v%@) へようこそ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier (v%@)에 오신 것을 환영합니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido a MemoPier (v%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue dans MemoPier (v%@)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen bei MemoPier (v%@)"
+          }
+        }
+      }
+    },
+    "Work Notes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Work Notes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作紀錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作業ノート"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 노트"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas de trabajo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes de travail"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeitsnotizen"
+          }
+        }
+      }
+    },
+    "Work Notes are off. Run memopier worknotes --on to allow capture.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Work Notes are off. Run memopier worknotes --on to allow capture."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作记录已关闭。请运行 memopier worknotes --on 允许捕获。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作紀錄已關閉。請執行 memopier worknotes --on 允許擷取。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作業ノートがオフです。記録を許可するには memopier worknotes --on を実行してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 노트가 꺼져 있습니다. 캡처를 허용하려면 memopier worknotes --on을 실행하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las notas de trabajo están desactivadas. Ejecute memopier worknotes --on para permitir la captura."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les notes de travail sont désactivées. Exécutez memopier worknotes --on pour autoriser la capture."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeitsnotizen sind aus. Führen Sie memopier worknotes --on aus, um die Erfassung zu erlauben."
+          }
+        }
+      }
+    },
+    "Would enable Project Memory.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would enable Project Memory."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将启用项目记忆。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將啟用專案記憶。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリを有効化します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리를 활성화합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habilitaría la memoria del proyecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activerait la mémoire de projet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würde das Projektgedächtnis aktivieren."
+          }
+        }
+      }
+    },
+    "Would import up to %lld Claude notes for recall only.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would import up to %lld Claude notes for recall only."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将导入最多 %lld 条 Claude 笔记（仅用于检索）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將匯入最多 %lld 條 Claude 筆記（僅用於檢索）。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大 %lld 件の Claude ノートを検索専用として取り込みます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최대 %lld개의 Claude 노트를 검색 전용으로 가져옵니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importaría hasta %lld notas de Claude solo para recuperación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importerait jusqu'à %lld notes Claude en rappel seul."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würde bis zu %lld Claude-Notizen nur für recall importieren."
+          }
+        }
+      }
+    },
+    "Would register and enable Project Memory.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would register and enable Project Memory."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将注册并启用项目记忆。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將註冊並啟用專案記憶。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトメモリを登録して有効化します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 메모리를 등록하고 활성화합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registraría y habilitaría la memoria del proyecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrerait et activerait la mémoire de projet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würde das Projektgedächtnis registrieren und aktivieren."
+          }
+        }
+      }
+    },
+    "Would turn Mac-wide Work Notes off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would turn Mac-wide Work Notes off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将关闭全机工作记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將關閉全機工作紀錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 全体の作業ノートをオフにします"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 전체 작업 노트를 끕니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivaría las notas de trabajo en todo el Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactiverait les notes de travail sur tout le Mac"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würde Mac-weite Arbeitsnotizen ausschalten"
+          }
+        }
+      }
+    },
+    "Would turn Mac-wide Work Notes on": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would turn Mac-wide Work Notes on"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将开启全机工作记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將開啟全機工作紀錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 全体の作業ノートをオンにします"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 전체 작업 노트를 켭니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activaría las notas de trabajo en todo el Mac"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activerait les notes de travail sur tout le Mac"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würde Mac-weite Arbeitsnotizen einschalten"
+          }
+        }
+      }
+    },
+    "Writer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writer"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入器"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入器"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライター"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "라이터"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistreur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writer"
+          }
+        }
+      }
+    },
+    "Yielded to Herdway (active)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yielded to Herdway (active)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已让位给 Herdway（运行中）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已讓位給 Herdway（執行中）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herdway に委譲済み（稼働中）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herdway에 양보됨 (활성)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cedido a Herdway (activo)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cédé à Herdway (actif)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An Herdway übergeben (aktiv)"
+          }
+        }
+      }
+    },
+    "absent or unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "absent or unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不存在或不可用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不存在或不可用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未作成または利用不可"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "없거나 사용 불가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ausente o no disponible"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "absent ou indisponible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fehlt oder nicht verfügbar"
+          }
+        }
+      }
+    },
+    "cli.help": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — local storage and retrieval of agent-readable memory\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\nAgent saves are recall-only until the owner approves them for startup.\nAgents receive memory only as tool results and a bounded session digest (--no-digest omits it);\nOwner connection setup changes settings after a reviewed --apply; --digest-hook adds the Codex or Antigravity startup hook.\n\nLanguages: --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de (or MEMOPIER_LANG / LC_ALL / LANG).\nHistorical delivery commands are available under memopier legacy --help.\nExit codes: 0 success, 1 error, 2 preview/refusal, 3 concurrent/version conflict.\nFixture overrides: MEMOPIER_HOME and MEMOPIER_DATA. No network or telemetry."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — 面向编程智能体的本地项目记忆存储与检索工具\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\n智能体保存的记忆在所有者批准进入启动摘要前仅可供检索（recall）。\n智能体仅通过工具返回值与有界会话摘要接收记忆（--no-digest 可省略摘要）。\n连接配置仅在审核并通过 --apply 后修改设置；--digest-hook 用于添加 Codex 或 Antigravity 启动钩子。\n\n语言：--lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de（或设置 MEMOPIER_LANG / LC_ALL / LANG）。\n历史兼容命令可通过 memopier legacy --help 查看。\n退出码：0 成功，1 错误，2 预览/拒绝，3 并发/版本冲突。\n测试目录覆盖：MEMOPIER_HOME 与 MEMOPIER_DATA。无网络请求与遥测。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — 面向程式代理的本機專案記憶儲存與檢索工具\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\n代理儲存的記憶在擁有者核准進入啟動摘要前僅供檢索（recall）。\n代理僅透過工具結果與有界工作階段摘要接收記憶（--no-digest 可省略摘要）。\n連線設定僅在檢視並傳入 --apply 後修改設定；--digest-hook 會新增 Codex 或 Antigravity 啟動掛鉤。\n\n語言：--lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de（或設定 MEMOPIER_LANG / LC_ALL / LANG）。\n歷史相容命令請執行 memopier legacy --help。\n結束碼：0 成功、1 錯誤、2 預覽/拒絕、3 並行/版本衝突。\n測試目錄覆寫：MEMOPIER_HOME 與 MEMOPIER_DATA。零網路與零遙測。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — エージェント可読メモリのローカル保存・検索ツール\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\nエージェントが保存した項目は、所有者が起動ダイジェストへ承認するまで検索（recall）専用です。\nエージェントにはツール結果と上限付きのセッション要約のみが渡されます（--no-digest で省略可能）。\n接続設定の変更は確認後の --apply で適用されます。--digest-hook は Codex/Antigravity の起動フックを追加します。\n\n言語: --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de（または MEMOPIER_LANG / LC_ALL / LANG）。\n旧互換コマンドは memopier legacy --help を参照してください。\n終了コード: 0 成功、1 エラー、2 プレビュー/拒否、3 競合/バージョン不一致。\nフィクスチャ上書き: MEMOPIER_HOME、MEMOPIER_DATA。通信・テレメトリなし。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — 에이전트가 읽을 수 있는 로컬 프로젝트 메모리 저장 및 검색 도구\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\n에이전트가 저장한 메모리는 소유자가 시작 요약에 승인하기 전까지 검색(recall) 전용입니다.\n에이전트는 도구 결과와 크기 제한이 있는 세션 요약으로만 메모리를 받습니다 (--no-digest로 생략).\n연결 설정 변경은 검토 후 --apply로 적용됩니다. --digest-hook은 Codex 또는 Antigravity 시작 훅을 추가합니다.\n\n언어: --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de (또는 MEMOPIER_LANG / LC_ALL / LANG).\n이전 호환 명령은 memopier legacy --help에서 확인할 수 있습니다.\n종료 코드: 0 성공, 1 오류, 2 미리보기/거부, 3 동시성/버전 충돌.\n픽스처 재정의: MEMOPIER_HOME 및 MEMOPIER_DATA. 네트워크 및 텔레메트리 없음."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — almacenamiento y recuperación local de memoria legible por agentes\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\nLos elementos guardados por agentes son solo para recuperación (recall) hasta que el propietario los apruebe para el inicio.\nLos agentes reciben memoria solo como resultados de herramientas y un resumen acotado (--no-digest lo omite).\nLa configuración de conexión cambia ajustes tras un --apply revisado; --digest-hook añade el hook inicial de Codex o Antigravity.\n\nIdiomas: --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de (o MEMOPIER_LANG / LC_ALL / LANG).\nLos comandos históricos están disponibles en memopier legacy --help.\nCódigos de salida: 0 éxito, 1 error, 2 vista previa/rechazo, 3 conflicto de concurrencia/versión.\nVariables de entorno de pruebas: MEMOPIER_HOME y MEMOPIER_DATA. Sin red ni telemetría."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — stockage et récupération locaux de mémoire lisible par les agents\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\nLes éléments enregistrés par les agents restent en rappel seul (recall) tant que le propriétaire ne les approuve pas pour le démarrage.\nLes agents ne reçoivent la mémoire que via les résultats d'outils et un résumé borné (--no-digest l'omet).\nLa connexion modifie les réglages uniquement après un --apply examiné ; --digest-hook ajoute le hook de démarrage Codex ou Antigravity.\n\nLangues : --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de (ou MEMOPIER_LANG / LC_ALL / LANG).\nLes commandes historiques sont disponibles sous memopier legacy --help.\nCodes de sortie : 0 succès, 1 erreur, 2 aperçu/refus, 3 conflit de concurrence/version.\nSurcharges de test : MEMOPIER_HOME et MEMOPIER_DATA. Sans réseau ni télémétrie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MemoPier — lokale Speicherung und Abfrage von agentenlesbarem Projektgedächtnis\nmemopier [--lang CODE] <command> ...\nmemopier demo [--fast] [--json] [--keep-temp] [--lang CODE]\nmemopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]\n              [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n              [--binary ABSOLUTE_PATH] [--app-bridge] [--writer] [--lang CODE]\nmemopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]\nmemopier verify-resources\nmemopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]\nmemopier writer status [--json] [--lang CODE]\nmemopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]\nmemopier writer disable [--apply --review-token TOKEN]\nmemopier writer undo --undo RECEIPT\nmemopier writer scan [--since 72h] [--dry-run] [--json]\n\nmemopier project register --path ABSOLUTE_PROJECT_ROOT\nmemopier project enable|disable|inspect --project PROJECT_ID\nmemopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]\nmemopier project import-folders --project PROJECT_ID\nmemopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]\nmemopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)\nmemopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)\nmemopier project sync-claude --project PROJECT_ID [--dry-run]\nmemopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]\nmemopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]\nmemopier project agents --project PROJECT_ID\nmemopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]\nmemopier project undo-connection --undo RECEIPT\nmemopier worknotes --on | --off | --status [--json] [--days N] [--roots]\nmemopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]\nmemopier worknote put --root PATH --file NOTE_JSON [--writer NAME]\nmemopier project export --project PROJECT_ID --out NEW_SQLITE_FILE\nmemopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]\nmemopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]\nmemopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]\nmemopier memory schema\nmemopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]\nmemopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]\n\nVon Agenten gespeicherte Einträge stehen nur für recall bereit, bis der Eigentümer sie für den Start freigibt.\nAgenten erhalten Speicher nur als Tool-Ergebnisse und als begrenzten Sitzungsauszug (--no-digest lässt ihn weg).\nVerbindungseinrichtung ändert Einstellungen erst nach geprüftem --apply; --digest-hook fügt den Codex- oder Antigravity-Start-Hook hinzu.\n\nSprachen: --lang en|zh-Hans|zh-Hant|ja|ko|es|fr|de (oder MEMOPIER_LANG / LC_ALL / LANG).\nÄltere Kompatibilitätsbefehle stehen unter memopier legacy --help bereit.\nExit-Codes: 0 Erfolg, 1 Fehler, 2 Vorschau/Ablehnung, 3 Nebenläufigkeits-/Versionskonflikt.\nTest-Überschreibungen: MEMOPIER_HOME und MEMOPIER_DATA. Kein Netzwerk, keine Telemetrie."
+          }
+        }
+      }
+    },
+    "error": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "error"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "error"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "erreur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
+      }
+    },
+    "errors": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "errors"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "erreurs"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
+      }
+    },
+    "excluded here": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "excluded here"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前目录已排除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前資料夾已排除"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダは除外対象"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 폴더는 제외됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "excluido aquí"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "exclu ici"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hier ausgeschlossen"
+          }
+        }
+      }
+    },
+    "included here": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "included here"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前目录已包含"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前資料夾已包含"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダは対象"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 폴더는 포함됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "incluido aquí"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "inclus ici"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hier eingeschlossen"
+          }
+        }
+      }
+    },
+    "ineligible folder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ineligible folder"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不适用目录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不適用資料夾"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対象外フォルダ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "적격하지 않은 폴더"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "carpeta no elegible"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dossier non éligible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nicht zulässiger Ordner"
+          }
+        }
+      }
+    },
+    "init.help": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\nPreview shared Project Memory, agent-wide settings and this Mac's Work Notes preference.\n--dry-run always previews. Non-interactive input and --json require --yes to apply.\n--yes keeps existing Work Notes choices and enables handoffs on first setup.\nOn a new project, matching Claude notes are imported for recall only.\n--app-bridge installs the optional Antigravity skill. --writer enables local capture hooks.\nWithout --scope, setup suggests the Git root and respects registered subprojects.\nExit codes are 0 ready, 1 error, 2 preview or partial conflict, 3 concurrent change."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\n预览共享项目记忆、智能体全局配置以及本机工作记录偏好。\n--dry-run 始终仅预览。非交互输入与 --json 需要传入 --yes 才会应用更改。\n--yes 会保留现有的工作记录选择，并在首次配置时启用会话交接。\n在新项目中，匹配的 Claude 笔记将仅导入供检索（recall）。\n--app-bridge 安装可选的 Antigravity 技能；--writer 启用本地捕获钩子。\n未指定 --scope 时，配置会建议使用 Git 根目录并尊重已注册的子项目。\n退出码：0 就绪，1 错误，2 预览或部分冲突，3 并发修改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\n預覽共享專案記憶、代理全域設定與本機工作紀錄偏好。\n--dry-run 始終僅預覽。非互動輸入與 --json 需要傳入 --yes 才會套用變更。\n--yes 會保留現有的工作紀錄選擇，並在首次設定時啟用工作階段交接。\n在新專案中，符合的 Claude 筆記僅匯入供檢索（recall）。\n--app-bridge 安裝選用的 Antigravity 技能；--writer 啟用本機擷取掛鉤。\n未指定 --scope 時，設定會建議使用 Git 根目錄並尊重已註冊的子專案。\n結束碼：0 就緒、1 錯誤、2 預覽或部分衝突、3 並行變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\n共有プロジェクトメモリ、エージェント全体の設定、この Mac の作業ノート設定をプレビューします。\n--dry-run は常にプレビューします。非対話入力や --json で適用するには --yes が必要です。\n--yes は既存の作業ノート設定を維持し、初回設定時に引き継ぎを有効にします。\n新規プロジェクトでは一致する Claude ノートを検索（recall）専用で取り込みます。\n--app-bridge は任意の Antigravity スキルを導入し、--writer はローカル記録フックを有効にします。\n--scope 省略時は Git ルートを提案し、登録済みサブプロジェクトを尊重します。\n終了コード: 0 完了、1 エラー、2 プレビューまたは一部競合、3 同時変更。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\n공유 프로젝트 메모리, 에이전트 전역 설정 및 이 Mac의 작업 노트 기본 설정을 미리 봅니다.\n--dry-run은 항상 미리보기만 수행합니다. 비대화형 입력 및 --json에서 적용하려면 --yes가 필요합니다.\n--yes는 기존 작업 노트 선택을 유지하고 최초 설정 시 인계를 활성화합니다.\n새 프로젝트에서는 일치하는 Claude 노트를 검색(recall) 전용으로 가져옵니다.\n--app-bridge는 선택적 Antigravity 스킬을 설치하고, --writer는 로컬 캡처 훅을 활성화합니다.\n--scope가 없으면 Git 루트를 제안하며 등록된 하위 프로젝트를 존중합니다.\n종료 코드: 0 준비 완료, 1 오류, 2 미리보기 또는 부분 충돌, 3 동시 변경."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\nPrevisualiza la memoria de proyecto compartida, los ajustes de agentes y la preferencia de notas de trabajo de este Mac.\n--dry-run siempre previsualiza. La entrada no interactiva y --json requieren --yes para aplicar cambios.\n--yes conserva la elección actual de notas de trabajo y activa las entregas en la primera configuración.\nEn proyectos nuevos, las notas de Claude coincidentes se importan solo para recuperación (recall).\n--app-bridge instala la habilidad opcional de Antigravity. --writer activa los hooks locales de captura.\nSin --scope, sugiere la raíz Git y respeta los subproyectos registrados.\nCódigos de salida: 0 listo, 1 error, 2 vista previa o conflicto parcial, 3 cambio concurrente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\nPrévisualise la mémoire de projet partagée, les réglages globaux des agents et les notes de travail de ce Mac.\n--dry-run prévisualise toujours. Le mode non interactif et --json exigent --yes pour appliquer.\n--yes conserve le choix existant des notes de travail et active les relais à la première configuration.\nSur un nouveau projet, les notes Claude correspondantes sont importées en rappel seul (recall).\n--app-bridge installe la compétence Antigravity facultative. --writer active les hooks de capture locaux.\nSans --scope, propose la racine Git en respectant les sous-projets enregistrés.\nCodes de sortie : 0 prêt, 1 erreur, 2 aperçu ou conflit partiel, 3 modification concurrente."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]\n  [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]\n  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]\n  [--app-bridge] [--writer] [--lang CODE]\n\nZeigt eine Vorschau des gemeinsamen Projektgedächtnisses, der Agenten-Einstellungen und der Arbeitsnotizen dieses Macs.\n--dry-run zeigt immer eine Vorschau. Nicht-interaktive Eingabe und --json erfordern --yes zum Anwenden.\n--yes behält bestehende Arbeitsnotizen-Auswahlen bei und aktiviert Übergaben bei der Ersteinrichtung.\nBei neuen Projekten werden passende Claude-Notizen nur für recall importiert.\n--app-bridge installiert den optionalen Antigravity-Skill. --writer aktiviert lokale Erfassungs-Hooks.\nOhne --scope wird das Git-Stammverzeichnis vorgeschlagen und registrierte Unterprojekte werden respektiert.\nExit-Codes: 0 bereit, 1 Fehler, 2 Vorschau oder Teilkonflikt, 3 gleichzeitige Änderung."
+          }
+        }
+      }
+    },
+    "warning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "warning"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "advertencia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "avertissement"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnung"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "warnings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "警告"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "advertencias"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "avertissements"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warnungen"
+          }
+        }
+      }
+    },
+    "“%@”\n    Verify BUILD.md. No agent transcripts were read.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”\n    Verify BUILD.md. No agent transcripts were read."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”\n    请核实 BUILD.md。未读取任何智能体对话记录。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」\n    請核實 BUILD.md。未讀取任何代理對話紀錄。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」\n    BUILD.md を確認してください。エージェントの履歴は読み取っていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”\n    BUILD.md를 확인하세요. 에이전트 대화 기록은 읽지 않았습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«%@»\n    Verifique BUILD.md. No se leyó ninguna transcripción de agentes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "« %@ »\n    Vérifiez BUILD.md. Aucune transcription d'agent n'a été lue."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„%@“\n    Prüfen Sie BUILD.md. Es wurden keine Agenten-Transkripte gelesen."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

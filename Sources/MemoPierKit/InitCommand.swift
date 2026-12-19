@@ -3,26 +3,30 @@ import Foundation
 import MemoPierWire
 
 enum InitCommand {
-  static let help = """
-    memopier init [PATH] [--yes] [--dry-run] [--json] [--scope repo|folder]
-      [--agents claude-code,codex,antigravity] [--binary ABSOLUTE_PATH]
-      [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]
-      [--app-bridge] [--writer]
-
-    Preview shared Project Memory, agent-wide settings and this Mac's Work Notes preference.
-    --dry-run always previews. Non-interactive input and --json require --yes to apply.
-    --yes keeps existing Work Notes choices and enables handoffs on first setup.
-    On a new project, matching Claude notes are imported for recall only.
-    --app-bridge installs the optional Antigravity skill. --writer enables local capture hooks.
-    Without --scope, setup suggests the Git root and respects registered subprojects.
-    Exit codes are 0 ready, 1 error, 2 preview or partial conflict, 3 concurrent change.
-    """
+  static var help: String { MemoPierLocalization.string("init.help") }
 
   static func run(
     _ raw: [String], locations: Locations = AgentDetector.cliLocations(),
     tty: Bool = isatty(STDIN_FILENO) == 1,
     input: @escaping () -> String? = { readLine() },
     output: @escaping (String) -> Void = { print($0) }
+  ) throws {
+    let extracted = try Command.extractLanguage(Array(raw.dropFirst()))
+    let forward = [raw.first ?? "init"] + extracted.remaining
+    if let lang = extracted.language {
+      try MemoPierLocalization.withLanguage(lang) {
+        try runLocalized(forward, locations: locations, tty: tty, input: input, output: output)
+      }
+    } else {
+      try runLocalized(forward, locations: locations, tty: tty, input: input, output: output)
+    }
+  }
+
+  private static func runLocalized(
+    _ raw: [String], locations: Locations,
+    tty: Bool,
+    input: @escaping () -> String?,
+    output: @escaping (String) -> Void
   ) throws {
     if raw.contains("--help") || raw.contains("-h") { output(help); return }
     let json = raw.contains("--json") || (!tty && (raw.contains("--yes") || raw.contains("--dry-run")))
@@ -35,7 +39,7 @@ enum InitCommand {
                               input: input, output: output)
       try runner.run(&report)
     } catch is InitRunner.Declined {
-      report.summary = "Cancelled. No changes made."
+      report.summary = MemoPierLocalization.string("Cancelled. No changes made.")
     } catch {
       let error = MemoryAPIError.wrapping(error)
       let concurrent = ["conflict", "configuration_conflict", "authorization_changed"].contains(error.code)
@@ -140,7 +144,7 @@ private struct InitReport: Encodable {
   }
   var status = "preview"
   var exitCode: Int32 = 2
-  var summary = "Preview only. No changes made."
+  var summary = MemoPierLocalization.string("Preview only. No changes made.")
   var root: String?
   var branch: String?
   var store: String?
@@ -160,14 +164,18 @@ private struct InitReport: Encodable {
   var text: String {
     var lines = [summary]
     if let root {
-      lines.append("Project \(root)" + (branch.map { " (Git branch \($0))" } ?? ""))
+      if let branch {
+        lines.append(MemoPierLocalization.format("Project %@ (Git branch %@)", root, branch))
+      } else {
+        lines.append(MemoPierLocalization.format("Project %@", root))
+      }
     }
-    if let project { lines.append("Project ID \(project)") }
+    if let project { lines.append(MemoPierLocalization.format("Project ID %@", project)) }
     if status == "preview", let action = projectAction {
-      lines.append(action == "register" ? "Would register and enable Project Memory."
-        : action == "enable" ? "Would enable Project Memory." : "Project Memory is already enabled.")
+      lines.append(action == "register" ? MemoPierLocalization.string("Would register and enable Project Memory.")
+        : action == "enable" ? MemoPierLocalization.string("Would enable Project Memory.") : MemoPierLocalization.string("Project Memory is already enabled."))
     }
-    if let store { lines.append("Store \(store)") }
+    if let store { lines.append(MemoPierLocalization.format("Store %@", store)) }
     for agent in agents {
       lines.append("\(agent.agent.displayName) — \(agent.problem ?? agent.state.replacingOccurrences(of: "_", with: " "))")
       if let undo = agent.undo { lines.append("  " + undo) }
@@ -175,15 +183,19 @@ private struct InitReport: Encodable {
     }
     if let worknotes {
       let proposed = status == "preview" && worknotesChanged
-      lines.append((proposed ? "Would turn Mac-wide Work Notes " : "Mac-wide Work Notes ") + (worknotes ? "on" : "off"))
+      if proposed {
+        lines.append(MemoPierLocalization.string(worknotes ? "Would turn Mac-wide Work Notes on" : "Would turn Mac-wide Work Notes off"))
+      } else {
+        lines.append(MemoPierLocalization.string(worknotes ? "Mac-wide Work Notes on" : "Mac-wide Work Notes off"))
+      }
     }
     if claudeNotes > 0 {
       lines.append(status == "preview"
-        ? "Would import up to \(claudeNotes) Claude notes for recall only."
-        : "Imported \(claudeImported) Claude notes for recall only.")
+        ? MemoPierLocalization.format("Would import up to %lld Claude notes for recall only.", claudeNotes)
+        : MemoPierLocalization.format("Imported %lld Claude notes for recall only.", claudeImported))
     }
     if let writerPreview, status == "preview" { lines.append(writerPreview) }
-    if let writerMode { lines.append("Automatic capture mode — \(writerMode)") }
+    if let writerMode { lines.append(MemoPierLocalization.format("Automatic capture mode — %@", writerMode)) }
     if let writerProblem { lines.append(writerProblem) }
     return TextSafety.clean((lines + nextSteps).joined(separator: "\n"))
   }
@@ -374,7 +386,7 @@ private struct InitRunner {
   func run(_ report: inout InitReport) throws {
     let locations = reader.locations
     let preview = !interactive && (!options.yes || options.dryRun)
-    if interactive { output("Welcome to MemoPier (v\(BuildInfo.version))") }
+    if interactive { output(MemoPierLocalization.format("Welcome to MemoPier (v%@)", BuildInfo.version)) }
     let (root, top) = try planner.projectRoot { top, folder in
       try ask("Use Git root \(top)? Choose no to register only \(folder).")
     }
@@ -474,7 +486,7 @@ private struct InitRunner {
       }
     }
     if preview {
-      report.nextSteps.append("Run memopier init interactively or add --yes to apply the reviewed changes.")
+      report.nextSteps.append(MemoPierLocalization.string("Run memopier init interactively or add --yes to apply the reviewed changes."))
       return
     }
 
@@ -546,8 +558,8 @@ private struct InitRunner {
     let conflict = report.agents.contains { $0.problem != nil } || report.writerProblem != nil
     report.exitCode = conflict ? 2 : 0
     report.status = conflict ? "partial" : changed ? "initialized" : "already_initialized"
-    report.summary = conflict ? "Project Memory enabled. Some settings need review."
-      : changed ? "Project Memory enabled." : "Already initialized."
+    report.summary = conflict ? MemoPierLocalization.string("Project Memory enabled. Some settings need review.")
+      : changed ? MemoPierLocalization.string("Project Memory enabled.") : MemoPierLocalization.string("Already initialized.")
     if let receipt = report.writerReceipt {
       report.nextSteps.append("To undo setup, run memopier writer undo --undo \(receipt) before undoing agent connections.")
     }
@@ -559,11 +571,11 @@ private struct InitRunner {
         let hooks = report.writerReceipt == nil ? "startup hook" : "startup and Stop hooks"
         report.nextSteps.append("Review and approve MemoPier's \(hooks) in Codex /hooks.")
       }
-      if !plans.isEmpty { report.nextSteps.append("Start a new agent session in this folder.") }
+      if !plans.isEmpty { report.nextSteps.append(MemoPierLocalization.string("Start a new agent session in this folder.")) }
       if notes && mode == nil && report.writerReceipt == nil {
-        report.nextSteps.append("For automatic handoffs, run memopier writer enable or open Herdway.")
+        report.nextSteps.append(MemoPierLocalization.string("For automatic handoffs, run memopier writer enable or open Herdway."))
       }
-      report.nextSteps.append("Check connections with memopier doctor.")
+      report.nextSteps.append(MemoPierLocalization.string("Check connections with memopier doctor."))
     }
   }
 

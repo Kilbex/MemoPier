@@ -6,7 +6,7 @@ import MemoPierWire
 /// Only explicitly selected metadata is emitted. Never print database rows, settings
 /// excerpts, subprocess output or error descriptions from files under inspection.
 final class DoctorCommand {
-  static let usage = "memopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp]"
+  static let usage = "memopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp] [--lang CODE]"
   let manager: ProjectManager
   let binary = LauncherPath.preferred()
   let verbose: Bool
@@ -16,7 +16,7 @@ final class DoctorCommand {
   var project: ManagedProject?
   var codexBriefObserved: Bool?
   var report: [String: MemoryJSON] = ["format": .number(1), "version": .string(BuildInfo.version)]
-  var lines = ["MemoPier Doctor (v\(BuildInfo.version))"]
+  var lines = [MemoPierLocalization.format("MemoPier Doctor (v%@)", BuildInfo.version)]
   private var issues: [MemoryJSON] = []
 
   private init(verbose: Bool) {
@@ -27,9 +27,18 @@ final class DoctorCommand {
   }
 
   static func run(_ raw: [String]) throws {
+    let extracted = try Command.extractLanguage(Array(raw.dropFirst()))
+    if let lang = extracted.language {
+      try MemoPierLocalization.withLanguage(lang) { try runLocalized(extracted.remaining) }
+    } else {
+      try runLocalized(extracted.remaining)
+    }
+  }
+
+  private static func runLocalized(_ rest: [String]) throws {
     var selector: String?
     var options = Set<String>()
-    var arguments = raw.dropFirst().makeIterator()
+    var arguments = rest.makeIterator()
     while let option = arguments.next() {
       switch option {
       case "--help", "-h":
@@ -58,7 +67,7 @@ final class DoctorCommand {
   }
 
   func row(_ label: String, _ value: String) {
-    lines.append("  " + label.padding(toLength: max(label.count + 2, 22), withPad: " ", startingAt: 0) + value)
+    lines.append("  " + MemoPierLocalization.padColumn(label, minWidth: 22) + value)
   }
 
   func display(_ path: String) -> String {
@@ -76,7 +85,9 @@ final class DoctorCommand {
     let errors = issues.filter { $0["severity"] == .string("error") }.count
     let warnings = issues.count - errors
     let code: Int32 = errors > 0 ? 1 : warnings > 0 ? 2 : 0
-    let summary = errors > 0 ? "Errors" : warnings > 0 ? "Needs attention" : "Healthy"
+    let summary = errors > 0
+      ? MemoPierLocalization.string("Errors")
+      : warnings > 0 ? MemoPierLocalization.string("Needs attention") : MemoPierLocalization.string("Healthy")
     if json {
       report["issues"] = .array(issues)
       report["errors"] = .number(Double(errors))
@@ -85,13 +96,15 @@ final class DoctorCommand {
       report["status"] = .string(code == 0 ? "healthy" : code == 1 ? "error" : "needs_attention")
       try Command.printValue(MemoryJSON.object(report))
     } else {
-      if !issues.isEmpty { lines.append("\nAction Needed") }
+      if !issues.isEmpty { lines.append("\n" + MemoPierLocalization.string("Action Needed")) }
       for (index, issue) in issues.enumerated() {
         let label = issue["severity"] == .string("error") ? "ERR" : "WARN"
         lines.append("  \(index + 1). [\(label)] \(issue["message"]?.string ?? "")")
         lines.append("     \(issue["fix"]?.string ?? "")")
       }
-      lines.append("\n\(summary) (\(errors) \(errors == 1 ? "error" : "errors"), \(warnings) \(warnings == 1 ? "warning" : "warnings"))")
+      let errWord = MemoPierLocalization.string(errors == 1 ? "error" : "errors")
+      let warnWord = MemoPierLocalization.string(warnings == 1 ? "warning" : "warnings")
+      lines.append("\n" + MemoPierLocalization.format("%@ (%lld %@, %lld %@)", summary, errors, errWord, warnings, warnWord))
       print(lines.joined(separator: "\n"))
     }
     if code != 0 { throw MemoryCommandExit(code: code) }
@@ -109,9 +122,9 @@ final class DoctorCommand {
       issue("resources", "\(Resources.bundleName) is missing or corrupt.",
             "Reinstall MemoPier and run memopier verify-resources.", error: true)
     }
-    lines.append("\nInstallation")
-    row("Binary", display(binary) + (symlink ? " (stable symlink)" : ""))
-    row("Resource Bundle", intact ? "Loaded (\(rules) secret rules, tokenizer OK)" : "Missing or corrupt")
+    lines.append("\n" + MemoPierLocalization.string("Installation"))
+    row(MemoPierLocalization.string("Binary"), display(binary) + (symlink ? MemoPierLocalization.string(" (stable symlink)") : ""))
+    row(MemoPierLocalization.string("Resource Bundle"), intact ? MemoPierLocalization.format("Loaded (%lld secret rules, tokenizer OK)", rules) : MemoPierLocalization.string("Missing or corrupt"))
     var info = stat()
     let directory = manager.directory.path
     var mode: String?
@@ -130,7 +143,7 @@ final class DoctorCommand {
     } else if errno != ENOENT {
       issue("control_directory", "Cannot inspect MemoPierControl.", "Check directory permissions.", error: true)
     }
-    row("Control Directory", display(directory) + " (\(mode ?? "absent or unavailable"))")
+    row(MemoPierLocalization.string("Control Directory"), display(directory) + " (\(mode ?? MemoPierLocalization.string("absent or unavailable")))")
     report["installation"] = .object([
       "binary": .string(display(binary)), "executable": .bool(executable), "stable_symlink": .bool(symlink),
       "bundle": .bool(Resources.bundle != nil), "resources_verified": .bool(intact),
@@ -172,13 +185,13 @@ final class DoctorCommand {
             "Check MemoPierControl/projects.json and restore a known good backup.", error: true)
       return
     }
-    lines.append("\nCurrent Folder (\(display(folder)))")
+    lines.append("\n" + MemoPierLocalization.format("Current Folder (%@)", display(folder)))
     var result: [String: MemoryJSON] = ["folder": .string(display(folder)), "registered": .bool(project != nil)]
     defer { report["project"] = .object(result) }
     do {
       guard let project else {
-        row("Project Memory", "Unregistered")
-        issue("unregistered", "Project Memory is not configured here.", "Run memopier init in this folder.")
+        row(MemoPierLocalization.string("Project Memory"), MemoPierLocalization.string("Unregistered"))
+        issue("unregistered", MemoPierLocalization.string("Project Memory is not configured here."), MemoPierLocalization.string("Run memopier init in this folder."))
         var walk = RepositoryWalk()
         if let repo = walk.repository(folder) {
           try ProjectManager.checkTracked(repo.top, requireGit: true)
@@ -190,9 +203,9 @@ final class DoctorCommand {
       let id = display(project.id)
       result["id"] = .string(id)
       result["enabled"] = .bool(project.enabled)
-      row("Project Memory", "\(project.enabled ? "Enabled" : "Disabled") (\(id))")
+      row(MemoPierLocalization.string("Project Memory"), "\(project.enabled ? MemoPierLocalization.string("Enabled") : MemoPierLocalization.string("Disabled")) (\(id))")
       if !project.enabled {
-        issue("project_disabled", "Project Memory is disabled.", "To enable it, run memopier init in this folder.")
+        issue("project_disabled", MemoPierLocalization.string("Project Memory is disabled."), MemoPierLocalization.string("To enable it, run memopier init in this folder."))
       }
       // Validate a disabled registration without enabling it. A newly registered,
       // never-enabled project legitimately has a manifest but no database yet.
@@ -201,7 +214,7 @@ final class DoctorCommand {
       try manager.validate(check, path: boundary, creating: !project.enabled && !project.initialized)
       result["binding"] = .string("valid")
       result["tracked_artifacts"] = .bool(false)
-      row("Git Safety", "No tracked memory artifacts")
+      row(MemoPierLocalization.string("Git Safety"), MemoPierLocalization.string("No tracked memory artifacts"))
       let includes = try manager.includeStatus(project, in: registry).array ?? []
       // includeStatus checks folder, store and manifest identity. Also verify
       // each admitted SQLite store before counting it as readable.
@@ -213,7 +226,7 @@ final class DoctorCommand {
       }
       result["included"] = .number(Double(includes.count))
       result["readable"] = .number(Double(readable))
-      if !includes.isEmpty { row("Included projects", "\(readable) of \(includes.count) readable") }
+      if !includes.isEmpty { row(MemoPierLocalization.string("Included projects"), MemoPierLocalization.format("%lld of %lld readable", readable, includes.count)) }
       if readable < includes.count {
         issue("includes", "An included project is disabled or unavailable.", "Review includes with memopier project inspect.",
               error: readable + disabled < includes.count)
@@ -221,7 +234,7 @@ final class DoctorCommand {
       if !project.initialized { return }
       let file = display(project.store + "/memopier.sqlite")
       result["store"] = .string(file)
-      row("Canonical Store", file)
+      row(MemoPierLocalization.string("Canonical Store"), file)
       let (db, schema) = try checkedStore(project)
       result["quick_check"] = .string("ok")
       result["schema"] = .number(Double(schema))
@@ -284,7 +297,7 @@ final class DoctorCommand {
     let startup = Int(counts?["startup"] ?? "") ?? 0
     let drafts = try db.run("SELECT COUNT(*) AS n FROM records WHERE workspace_id=? AND status='candidate'", [id])
       .first?["n"].flatMap(Int.init) ?? 0
-    row("Memories", "\(startup) startup, \(live - startup) recall-only, \(drafts) drafts")
+    row(MemoPierLocalization.string("Memories"), MemoPierLocalization.format("%lld startup, %lld recall-only, %lld drafts", startup, live - startup, drafts))
     return .object(["active": .number(Double(live)), "startup": .number(Double(startup)),
                     "recall_only": .number(Double(live - startup)), "drafts": .number(Double(drafts))])
   }

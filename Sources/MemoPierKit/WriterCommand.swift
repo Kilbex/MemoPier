@@ -10,6 +10,16 @@ enum WriterCommand {
     memopier writer scan [--since 72h] [--dry-run] [--json]
     """
   static func run(_ raw: [String]) throws {
+    let extracted = try Command.extractLanguage(Array(raw.dropFirst()))
+    let forward = [raw.first ?? "writer"] + extracted.remaining
+    if let lang = extracted.language {
+      try MemoPierLocalization.withLanguage(lang) { try runLocalized(forward) }
+    } else {
+      try runLocalized(forward)
+    }
+  }
+
+  private static func runLocalized(_ raw: [String]) throws {
     if raw.dropFirst().contains("--help") || raw.dropFirst().contains("-h") {
       print(help)
       return
@@ -35,8 +45,8 @@ enum WriterCommand {
       var status = manager.standaloneWriterStatus().object ?? [:]
       let yielded = settings != nil && manager.herdwayWriterActive
       let state = status["state"]?.string ?? "unknown"
-      let summary = yielded ? "Yielded to Herdway (active)" :
-        (settings.map { "memopier-writer (\($0.mode)) · \(state)" } ?? "Standalone writer disabled")
+      let summary = yielded ? MemoPierLocalization.string("Yielded to Herdway (active)") :
+        (settings.map { "memopier-writer (\($0.mode)) · \(state)" } ?? MemoPierLocalization.string("Standalone writer disabled"))
       let enabled = try manager.workNotesEnabled()
       status["work_notes"] = .bool(enabled)
       status["summary"] = .string(summary)
@@ -46,12 +56,12 @@ enum WriterCommand {
       if args.has("--json") { try Command.printValue(MemoryJSON.object(status)) }
       else {
         print(summary)
-        if !enabled { print("Work Notes are off. Run memopier worknotes --on to allow capture.") }
+        if !enabled { print(MemoPierLocalization.string("Work Notes are off. Run memopier worknotes --on to allow capture.")) }
       }
     case "undo":
       guard args.flags.isEmpty, args.values.count == 1, let receipt = args.value("--undo") else { throw usage }
       try ProjectManager(locations: locations).undoWriter(receipt)
-      print("Undone \(receipt)")
+      print(MemoPierLocalization.format("Undone %@", receipt))
     case "enable", "disable":
       let enable = args.words[1] == "enable"
       guard args.flags.isSubset(of: ["--apply", "--json"]),

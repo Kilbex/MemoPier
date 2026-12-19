@@ -5,14 +5,23 @@ import MemoPierWire
 /// Real stdio requests with synthetic agents. Only the demo's own fixture is ever a note source.
 enum DemoCommand {
   static func run(_ raw: [String]) throws {
-    let options = Set(raw.dropFirst())
+    let extracted = try Command.extractLanguage(Array(raw.dropFirst()))
+    if let lang = extracted.language {
+      try MemoPierLocalization.withLanguage(lang) { try runLocalized(extracted.remaining) }
+    } else {
+      try runLocalized(extracted.remaining)
+    }
+  }
+
+  private static func runLocalized(_ rest: [String]) throws {
+    let options = Set(rest)
     if options.contains("--help") || options.contains("-h") {
-      print("memopier demo [--fast] [--json] [--keep-temp]")
+      print("memopier demo [--fast] [--json] [--keep-temp] [--lang CODE]")
       return
     }
     try Resources.requireSecretRules()
     guard options.isSubset(of: ["--fast", "--json", "--keep-temp"]) else {
-      throw MPError.invalid("Use memopier demo [--fast] [--json] [--keep-temp]")
+      throw MPError.invalid("Use memopier demo [--fast] [--json] [--keep-temp] [--lang CODE]")
     }
     guard let executable = Bundle.main.executableURL?.resolvingSymlinksInPath() else {
       throw MPError.invalid("Cannot locate memopier")
@@ -122,7 +131,7 @@ enum DemoCommand {
         if isatty(STDOUT_FILENO) != 0 && !options.contains("--fast") { usleep(300_000) }
       }
     }
-    if !json { print("MemoPier  /  Ledger release check\nReal local MCP server, simulated agents, temporary data.") }
+    if !json { print(MemoPierLocalization.string("MemoPier  /  Ledger release check\nReal local MCP server, simulated agents, temporary data.")) }
     // A home directory can itself be a dotfiles repository. Never write its Git metadata.
     var walk = RepositoryWalk()
     guard walk.repository(project.path) == nil else {
@@ -140,14 +149,14 @@ enum DemoCommand {
       throw MPError.invalid("Expected the first memory revision")
     }
     let ref = String(saved[range])
-    try step("Claude Code saves a project rule", "\(ref)  \(rule)", ["remember", "saved_reference"])
+    try step(MemoPierLocalization.string("Claude Code saves a project rule"), "\(ref)  \(rule)", ["remember", "saved_reference"])
 
     let found = try mcp(.antigravity, "recall", ["query": "migration checks"])
     let evidence = try mcp(.antigravity, "expand", ["refs": [ref]])
     guard found.contains(ref), found.contains(rule), found.contains("claude-code"), evidence.contains("BUILD.md:1") else {
       throw MPError.invalid("Expected the saved rule and its source")
     }
-    try step("Antigravity CLI checks Claude Code’s evidence", "BUILD.md:1  " + rule, ["recall", "author", "expand"])
+    try step(MemoPierLocalization.string("Antigravity CLI checks Claude Code’s evidence"), "BUILD.md:1  " + rule, ["recall", "author", "expand"])
 
     _ = try mcp(.codex, "remember", ["kind": "fact", "summary": "Demo API key sk-demo" + String(repeating: "x", count: 24),
                                     "evidence": "Synthetic input"], expectSecret: true)
@@ -164,7 +173,7 @@ enum DemoCommand {
     guard next != ref, ref.split(separator: "@").first == next.split(separator: "@").first, latest.contains(next), latest.contains(updated), !latest.contains(ref) else {
       throw MPError.invalid("Expected a single current revision")
     }
-    try step("MemoPier rejects a fake key. Codex revises the rule.", "\(next)  \(updated)",
+    try step(MemoPierLocalization.string("MemoPier rejects a fake key. Codex revises the rule."), "\(next)  \(updated)",
              ["unsafe_content", "replaces", "no_stale_duplicate"])
 
     try owner("worknotes", "--on")
@@ -184,19 +193,23 @@ enum DemoCommand {
     guard report.contains(quote), report.contains(AgentSurface.workNoteTrustHeader), report.contains("BUILD.md") else {
       throw MPError.invalid("Expected a quoted report with changed files and a trust warning")
     }
-    try step("Codex picks up a sample Antigravity note", "“\(quote)”\n    Verify BUILD.md. No agent transcripts were read.",
+    try step(MemoPierLocalization.string("Codex picks up a sample Antigravity note"),
+             MemoPierLocalization.format("“%@”\n    Verify BUILD.md. No agent transcripts were read.", quote),
              ["pickup", "changed_files", "untrusted_quote"])
     try owner("worknotes", "--off")
     _ = try mcp(.antigravity, nil)
-    try step("An unrelated folder exposes zero tools", "Project Memory is off there, and Work Notes are off.",
+    try step(MemoPierLocalization.string("An unrelated folder exposes zero tools"),
+             MemoPierLocalization.string("Project Memory is off there, and Work Notes are off."),
              ["empty_tools"])
     if !keep { try FileManager.default.removeItem(at: base) }
     if json {
       try Command.printJSON(["ok": true, "steps": steps, "removed": !keep,
                              "directory": keep ? base.path as Any : NSNull()])
     } else {
-      let cleanup = keep ? "Demo data kept at \(base.path)." : "Demo data removed."
-      print("\nDone. \(cleanup) Your agent settings were left untouched.\nNext, run cd <your-repo> && memopier init")
+      let cleanup = keep
+        ? MemoPierLocalization.format("Demo data kept at %@.", base.path)
+        : MemoPierLocalization.string("Demo data removed.")
+      print(MemoPierLocalization.format("\nDone. %@ Your agent settings were left untouched.\nNext, run cd <your-repo> && memopier init", cleanup))
     }
   }
 }

@@ -31,14 +31,14 @@ struct Arguments {
         literalOnly = true
         i += 1
       } else if valued.contains(a) || extraValued.contains(a) {
-        guard i + 1 < args.count else { throw MPError.invalid("Missing value for \(a)") }
+        guard i + 1 < args.count else { throw MPError.invalid(MemoPierLocalization.format("Missing value for %@", a)) }
         values[a, default: []].append(args[i + 1])
         i += 2
       } else if boolean.contains(a) {
         flags.insert(a)
         i += 1
       } else if a.hasPrefix("--") {
-        throw MPError.invalid("Unknown option \(a)")
+        throw MPError.invalid(MemoPierLocalization.format("Unknown option %@", a))
       } else {
         words.append(a)
         i += 1
@@ -57,53 +57,7 @@ public enum Command {
     }
     return version
   }
-  public static let help = """
-    MemoPier — local storage and retrieval of agent-readable memory
-    memopier demo [--fast] [--json] [--keep-temp]
-    memopier init [PATH] [--scope repo|folder] [--dry-run | --yes] [--json] [--agents claude-code,codex,antigravity]
-                  [--worknotes | --no-worknotes] [--import-claude | --no-import-claude]
-                  [--binary ABSOLUTE_PATH] [--app-bridge] [--writer]
-    memopier doctor [--project PATH|ID] [--json] [--verbose] [--check-mcp]
-    memopier verify-resources
-    memopier agent pickup|recall|expand|remember [--workspace ABSOLUTE_PATH] [--actor antigravity]
-    memopier writer status [--json]
-    memopier writer enable [--mode hooks|daemon] [--agents LIST] [--apply --review-token TOKEN]
-    memopier writer disable [--apply --review-token TOKEN]
-    memopier writer undo --undo RECEIPT
-    memopier writer scan [--since 72h] [--dry-run] [--json]
-
-    memopier project register --path ABSOLUTE_PROJECT_ROOT
-    memopier project enable|disable|inspect --project PROJECT_ID
-    memopier project attach|rebind --project PROJECT_ID --path ABSOLUTE_ROOT [--adopt]
-    memopier project import-folders --project PROJECT_ID
-    memopier project import-claude --project PROJECT_ID [--path CLAUDE_MEMORY_FOLDER ...] [--draft | --recall-only]
-    memopier project include --project PROJECT_ID (--member MEMBER_ID [--name NAME] | --remove MEMBER_ID)
-    memopier project follow-claude --project PROJECT_ID (--path FOLDER ... | --current | --off)
-    memopier project sync-claude --project PROJECT_ID [--dry-run]
-    memopier project activity --project PROJECT_ID [--since EPOCH] [--after SEQUENCE] [--limit N]
-    memopier project usage --project PROJECT_ID [--days N | --since EPOCH] [--exclude-client NAME ...]
-    memopier project agents --project PROJECT_ID
-    memopier project connect|disconnect --project PROJECT_ID --agent claude-code|codex|antigravity [--binary ABSOLUTE_PATH] [--digest-hook] [--app-bridge] [--apply --review-token TOKEN]
-    memopier project undo-connection --undo RECEIPT
-    memopier worknotes --on | --off | --status [--json] [--days N] [--roots]
-    memopier worknotes --exclude PATH | --include PATH | --clear [--root PATH]
-    memopier worknote put --root PATH --file NOTE_JSON [--writer NAME]
-    memopier project export --project PROJECT_ID --out NEW_SQLITE_FILE
-    memopier project recover --project PROJECT_ID --path ROOT [--from BACKUP_SQLITE | --adopt] [--apply --review-token TOKEN]
-    memopier memory mcp --project PROJECT_ID|auto [--workspace ABSOLUTE_ROOT] --actor NAME --profile agent [--no-digest]
-    memopier memory brief --project PROJECT_ID|auto --actor NAME [--format text|codex-hook|claude-hook|antigravity-hook]
-    memopier memory schema
-    memopier memory --workspace ABSOLUTE_PATH --actor NAME [--input FILE|-] [--read-only]
-    memopier memory mcp --workspace ABSOLUTE_PATH --actor NAME [--read-only]
-
-    Agent saves are recall-only until the owner approves them for startup.
-    Agents receive memory only as tool results and a bounded session digest (--no-digest omits it);
-    Owner connection setup changes settings after a reviewed --apply; --digest-hook adds the Codex or Antigravity startup hook.
-
-    Historical delivery commands are available under memopier legacy --help.
-    Exit codes: 0 success, 1 error, 2 preview/refusal, 3 concurrent/version conflict.
-    Fixture overrides: MEMOPIER_HOME and MEMOPIER_DATA. No network or telemetry.
-    """
+  public static var help: String { MemoPierLocalization.string("cli.help") }
   public static let legacyHelp = """
     MemoPier historical recovery/delivery compatibility commands (deprecated).
     Prefix each command with memopier legacy. Direct aliases exclude install and doctor.
@@ -169,8 +123,53 @@ public enum Command {
       throw MPError.refused("Preview only; rerun with --apply to apply these changes")
     }
   }
+  static func extractLanguage(_ raw: [String], leadingOnly: Bool = false) throws -> (language: MemoPierLanguage?, remaining: [String]) {
+    var selected: MemoPierLanguage?
+    var out: [String] = []
+    var i = 0
+    while i < raw.count {
+      let a = raw[i]
+      if a == "--" {
+        out.append(contentsOf: raw[i...])
+        break
+      }
+      if a == "--lang" {
+        guard i + 1 < raw.count else { throw MPError.invalid(MemoPierLocalization.format("Missing value for %@", "--lang")) }
+        let code = raw[i + 1]
+        guard let parsed = MemoPierLanguage.parse(code) else {
+          let supported = MemoPierLanguage.allCases.map(\.rawValue).joined(separator: ", ")
+          throw MPError.invalid(MemoPierLocalization.format("Unknown language '%@'. Supported languages: %@", code, supported))
+        }
+        selected = parsed
+        i += 2
+      } else if a.hasPrefix("--lang=") {
+        let code = String(a.dropFirst("--lang=".count))
+        guard let parsed = MemoPierLanguage.parse(code) else {
+          let supported = MemoPierLanguage.allCases.map(\.rawValue).joined(separator: ", ")
+          throw MPError.invalid(MemoPierLocalization.format("Unknown language '%@'. Supported languages: %@", code, supported))
+        }
+        selected = parsed
+        i += 1
+      } else if leadingOnly {
+        out.append(contentsOf: raw[i...])
+        break
+      } else {
+        out.append(a)
+        i += 1
+      }
+    }
+    return (selected, out)
+  }
+
   public static func run(_ raw: [String]) throws {
-    try run(raw, legacy: false)
+    let extracted = try extractLanguage(raw, leadingOnly: true)
+    if let lang = extracted.language {
+      try MemoPierLocalization.withLanguage(lang) {
+        try run(extracted.remaining, legacy: false)
+      }
+    } else {
+      try run(extracted.remaining, legacy: false)
+    }
   }
   private static func run(_ raw: [String], legacy: Bool) throws {
     if !legacy && raw.first == "legacy" {
@@ -234,8 +233,9 @@ public enum Command {
       }
       let language: SetupLanguage
       if let value = args.value("--lang") {
-        guard let selected = SetupLanguage(rawValue: value) else {
-          throw MPError.invalid("Use --lang en or zh")
+        guard let selected = SetupLanguage.parse(value) else {
+          let supported = MemoPierLanguage.allCases.map(\.rawValue).joined(separator: ", ")
+          throw MPError.invalid(MemoPierLocalization.format("Unknown language '%@'. Supported languages: %@", value, supported))
         }
         language = selected
       } else {

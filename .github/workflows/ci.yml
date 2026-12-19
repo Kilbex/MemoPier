@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 tools/check-hygiene.py
+      - run: python3 tools/sync-l10n.py --check
       - run: sh tools/build.sh
       - run: swift test
       - run: .build/release/memopier verify-resources

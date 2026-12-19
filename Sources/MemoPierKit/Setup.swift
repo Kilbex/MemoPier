@@ -4,7 +4,14 @@ import MemoPierWire
 
 enum SetupLanguage: String, Codable {
   case en, zh
-  static var system: Self { Locale.preferredLanguages.first?.hasPrefix("zh") == true ? .zh : .en }
+  static var system: Self {
+    let resolved = MemoPierLocalization.current
+    return (resolved == .zhHans || resolved == .zhHant) ? .zh : .en
+  }
+  static func parse(_ raw: String) -> Self? {
+    guard let lang = MemoPierLanguage.parse(raw) else { return nil }
+    return (lang == .zhHans || lang == .zhHant) ? .zh : .en
+  }
   func text(_ english: String, _ chinese: String) -> String { self == .zh ? chinese : english }
 }
 
