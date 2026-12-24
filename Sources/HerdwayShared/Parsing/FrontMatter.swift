@@ -277,7 +277,7 @@ final class MiniYAML {
             } else if let f = itemText.trimmingCharacters(in: .whitespaces).first, ["|", ">", "[", "{"].contains(f) {
                 // `- |` block scalars and `- [a, b]` flow collections take the same path as a map value.
                 list.append(try parseValue(rest: itemText, after: &i, parentIndent: indent, lineNumber: l.number))
-            } else if itemText.isEmpty {
+            } else if stripComment(itemText).trimmingCharacters(in: .whitespaces).isEmpty {
                 // nested block (map or list) on following lines
                 if let nextIndent = firstContentIndent(from: i), nextIndent > indent {
                     let nl = lines[firstNonBlank(from: i)]
